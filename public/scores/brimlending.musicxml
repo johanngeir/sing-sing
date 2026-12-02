@@ -153,6 +153,7 @@
       </note>
     </measure>
     <measure number="2">
+      <print new-system="yes"/>
       <note>
         <rest measure="yes">
           <display-step>D</display-step>
@@ -163,6 +164,7 @@
       </note>
     </measure>
     <measure number="3">
+      <print new-system="yes"/>
       <note>
         <rest measure="yes">
           <display-step>D</display-step>
@@ -731,6 +733,7 @@
       </note>
     </measure>
     <measure number="13">
+      <print new-system="yes"/>
       <direction placement="above">
         <direction-type>
           <dynamics default-y="38" relative-x="-29">
@@ -978,6 +981,7 @@
       </note>
     </measure>
     <measure number="17">
+      <print new-system="yes"/>
       <direction placement="above">
         <direction-type>
           <dynamics default-y="30" relative-x="-26">
@@ -1208,6 +1212,7 @@
       </note>
     </measure>
     <measure number="22">
+      <print new-system="yes"/>
       <note>
         <pitch>
           <step>D</step>
@@ -1363,7 +1368,7 @@
       </note>
     </measure>
     <measure number="25">
-      <print new-page="yes">
+      <print new-system="yes" new-page="yes">
         <system-layout>
           <system-margins>
             <left-margin>148</left-margin>
@@ -1490,6 +1495,7 @@
       </note>
     </measure>
     <measure number="27">
+      <print new-system="yes"/>
       <direction placement="above">
         <direction-type>
           <words default-y="48" relative-x="-13" font-family="serif" font-size="9">dim.</words>
@@ -1691,6 +1697,7 @@
       </note>
     </measure>
     <measure number="33">
+      <print new-system="yes"/>
       <note>
         <rest measure="yes" />
         <duration>36</duration>
@@ -1886,6 +1893,7 @@
       </note>
     </measure>
     <measure number="36">
+      <print new-system="yes"/>
       <note>
         <pitch>
           <step>E</step>
@@ -2132,6 +2140,7 @@
       </note>
     </measure>
     <measure number="43">
+      <print new-system="yes"/>
       <direction placement="above">
         <direction-type>
           <dynamics default-y="36" relative-x="-26">
@@ -2323,6 +2332,7 @@
       </note>
     </measure>
     <measure number="2">
+      <print new-system="yes"/>
       <note>
         <rest measure="yes">
           <display-step>D</display-step>
@@ -2333,6 +2343,7 @@
       </note>
     </measure>
     <measure number="3">
+      <print new-system="yes"/>
       <note>
         <rest measure="yes">
           <display-step>D</display-step>
@@ -2895,6 +2906,7 @@
       </note>
     </measure>
     <measure number="13">
+      <print new-system="yes"/>
       <direction placement="above">
         <direction-type>
           <dynamics default-y="38" relative-x="-29">
@@ -3142,6 +3154,7 @@
       </note>
     </measure>
     <measure number="17">
+      <print new-system="yes"/>
       <direction placement="above">
         <direction-type>
           <dynamics default-y="30" relative-x="-26">
@@ -3372,6 +3385,7 @@
       </note>
     </measure>
     <measure number="22">
+      <print new-system="yes"/>
       <note>
         <pitch>
           <step>B</step>
@@ -3527,7 +3541,7 @@
       </note>
     </measure>
     <measure number="25">
-      <print new-page="yes">
+      <print new-system="yes" new-page="yes">
         <system-layout>
           <system-margins>
             <left-margin>148</left-margin>
@@ -3652,6 +3666,7 @@
       </note>
     </measure>
     <measure number="27">
+      <print new-system="yes"/>
       <direction placement="above">
         <direction-type>
           <words default-y="48" relative-x="-13" font-family="serif" font-size="9">dim.</words>
@@ -3814,6 +3829,7 @@
       </note>
     </measure>
     <measure number="33">
+      <print new-system="yes"/>
       <note>
         <rest measure="yes" />
         <duration>36</duration>
@@ -3949,6 +3965,7 @@
       </note>
     </measure>
     <measure number="36">
+      <print new-system="yes"/>
       <note>
         <pitch>
           <step>C</step>
@@ -4139,6 +4156,7 @@
       </note>
     </measure>
     <measure number="43">
+      <print new-system="yes"/>
       <direction placement="above">
         <direction-type>
           <dynamics default-y="36" relative-x="-26">
@@ -4340,6 +4358,7 @@
       </note>
     </measure>
     <measure number="2">
+      <print new-system="yes"/>
       <note>
         <rest measure="yes">
           <display-step>F</display-step>
@@ -4350,6 +4369,7 @@
       </note>
     </measure>
     <measure number="3">
+      <print new-system="yes"/>
       <note>
         <rest measure="yes">
           <display-step>F</display-step>
@@ -4862,6 +4882,7 @@
       </note>
     </measure>
     <measure number="13">
+      <print new-system="yes"/>
       <note>
         <pitch>
           <step>G</step>
@@ -5086,6 +5107,7 @@
       </note>
     </measure>
     <measure number="17">
+      <print new-system="yes"/>
       <note>
         <pitch>
           <step>G</step>
@@ -5302,6 +5324,7 @@
       </note>
     </measure>
     <measure number="22">
+      <print new-system="yes"/>
       <direction placement="below">
         <direction-type>
           <words default-y="-234" relative-x="-10" font-family="serif" font-style="italic" font-size="8">7. október 2015</words>
@@ -5456,7 +5479,7 @@
       </note>
     </measure>
     <measure number="25">
-      <print new-page="yes">
+      <print new-system="yes" new-page="yes">
         <system-layout>
           <system-margins>
             <left-margin>148</left-margin>
@@ -5587,6 +5610,7 @@
       </note>
     </measure>
     <measure number="27">
+      <print new-system="yes"/>
       <note>
         <pitch>
           <step>G</step>
@@ -5954,6 +5978,7 @@
       </note>
     </measure>
     <measure number="33">
+      <print new-system="yes"/>
       <note>
         <pitch>
           <step>A</step>
@@ -6124,6 +6149,7 @@
       </note>
     </measure>
     <measure number="36">
+      <print new-system="yes"/>
       <note>
         <pitch>
           <step>G</step>
@@ -6411,6 +6437,7 @@
       </note>
     </measure>
     <measure number="43">
+      <print new-system="yes"/>
       <note>
         <pitch>
           <step>E</step>
@@ -6606,6 +6633,7 @@
       </note>
     </measure>
     <measure number="2">
+      <print new-system="yes"/>
       <note>
         <rest measure="yes">
           <display-step>F</display-step>
@@ -6616,6 +6644,7 @@
       </note>
     </measure>
     <measure number="3">
+      <print new-system="yes"/>
       <note>
         <rest measure="yes">
           <display-step>F</display-step>
@@ -7128,6 +7157,7 @@
       </note>
     </measure>
     <measure number="13">
+      <print new-system="yes"/>
       <note>
         <pitch>
           <step>G</step>
@@ -7352,6 +7382,7 @@
       </note>
     </measure>
     <measure number="17">
+      <print new-system="yes"/>
       <note>
         <pitch>
           <step>G</step>
@@ -7568,6 +7599,7 @@
       </note>
     </measure>
     <measure number="22">
+      <print new-system="yes"/>
       <direction placement="below">
         <direction-type>
           <words default-y="-234" relative-x="-10" font-family="serif" font-style="italic" font-size="8">7. október 2015</words>
@@ -7725,7 +7757,7 @@
       </note>
     </measure>
     <measure number="25">
-      <print new-page="yes">
+      <print new-system="yes" new-page="yes">
         <system-layout>
           <system-margins>
             <left-margin>148</left-margin>
@@ -7855,6 +7887,7 @@
       </note>
     </measure>
     <measure number="27">
+      <print new-system="yes"/>
       <note>
         <pitch>
           <step>E</step>
@@ -8175,6 +8208,7 @@
       </note>
     </measure>
     <measure number="33">
+      <print new-system="yes"/>
       <note>
         <pitch>
           <step>F</step>
@@ -8348,6 +8382,7 @@
       </note>
     </measure>
     <measure number="36">
+      <print new-system="yes"/>
       <note>
         <pitch>
           <step>G</step>
@@ -8653,6 +8688,7 @@
       </note>
     </measure>
     <measure number="43">
+      <print new-system="yes"/>
       <note>
         <pitch>
           <step>C</step>
@@ -9335,6 +9371,7 @@
       </note>
     </measure>
     <measure number="2">
+      <print new-system="yes"/>
       <note>
         <pitch>
           <step>F</step>
@@ -9840,6 +9877,7 @@
       </note>
     </measure>
     <measure number="3">
+      <print new-system="yes"/>
       <note>
         <pitch>
           <step>E</step>
@@ -10781,6 +10819,7 @@
       </note>
     </measure>
     <measure number="9">
+      <print new-system="yes"/>
       <note>
         <pitch>
           <step>B</step>
@@ -11543,6 +11582,7 @@
       </note>
     </measure>
     <measure number="13">
+      <print new-system="yes"/>
       <note>
         <pitch>
           <step>G</step>
@@ -11749,6 +11789,7 @@
       </note>
     </measure>
     <measure number="14">
+      <print new-system="yes"/>
       <note>
         <pitch>
           <step>A</step>
@@ -12552,6 +12593,7 @@
       </note>
     </measure>
     <measure number="17">
+      <print new-system="yes"/>
       <note>
         <pitch>
           <step>E</step>
@@ -13022,6 +13064,7 @@
       </note>
     </measure>
     <measure number="19">
+      <print new-system="yes"/>
       <attributes>
         <time>
           <beats>3</beats>
@@ -13735,6 +13778,7 @@
       </note>
     </measure>
     <measure number="22">
+      <print new-system="yes"/>
       <note>
         <pitch>
           <step>D</step>
@@ -14641,6 +14685,7 @@
       </note>
     </measure>
     <measure number="25">
+      <print new-system="yes"/>
       <note>
         <pitch>
           <step>F</step>
@@ -15301,6 +15346,7 @@
       </note>
     </measure>
     <measure number="27">
+      <print new-system="yes"/>
       <note>
         <pitch>
           <step>G</step>
@@ -15930,6 +15976,7 @@
       </note>
     </measure>
     <measure number="30">
+      <print new-system="yes"/>
       <note>
         <rest />
         <duration>24</duration>
@@ -16525,6 +16572,7 @@
       </note>
     </measure>
     <measure number="33">
+      <print new-system="yes"/>
       <note>
         <rest />
         <duration>24</duration>
@@ -16739,6 +16787,7 @@
       </note>
     </measure>
     <measure number="34">
+      <print new-system="yes"/>
       <note>
         <rest />
         <duration>12</duration>
@@ -17349,6 +17398,7 @@
       </note>
     </measure>
     <measure number="36">
+      <print new-system="yes"/>
       <note>
         <rest />
         <duration>12</duration>
@@ -17881,6 +17931,7 @@
       </note>
     </measure>
     <measure number="38">
+      <print new-system="yes"/>
       <note>
         <rest measure="yes" />
         <duration>72</duration>
@@ -18757,6 +18808,7 @@
       </note>
     </measure>
     <measure number="43">
+      <print new-system="yes"/>
       <note>
         <pitch>
           <step>G</step>

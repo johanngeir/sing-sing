@@ -1,0 +1,5215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<score-partwise version="3.0">
+  <work>
+    <work-title>Lýs, milda ljós
+</work-title>
+  </work>
+  <identification>
+    <creator type="composer">T John H. Newman 1833 – Matthías Jochumsson – Vb. 1912
+L Charles H. Purday 1860 – BÞ 1912
+R Hymns ancient &amp; modern 1889</creator>
+    <rights>Copyright © </rights>
+    <encoding>
+      <encoding-date>2026-10-23</encoding-date>
+      <encoder>Gudny Einarsdottir</encoder>
+      <software>Sibelius 26.2.0</software>
+      <software>Direct export, not from Dolet</software>
+      <encoding-description>Sibelius / MusicXML 3.0</encoding-description>
+      <supports element="print" type="yes" value="yes" attribute="new-system" />
+      <supports element="print" type="yes" value="yes" attribute="new-page" />
+      <supports element="accidental" type="yes" />
+      <supports element="beam" type="yes" />
+      <supports element="stem" type="yes" />
+    </encoding>
+  </identification>
+  <defaults>
+    <scaling>
+      <millimeters>210</millimeters>
+      <tenths>1312</tenths>
+    </scaling>
+    <page-layout>
+      <page-height>1856</page-height>
+      <page-width>1312</page-width>
+      <page-margins type="both">
+        <left-margin>100</left-margin>
+        <right-margin>87</right-margin>
+        <top-margin>231</top-margin>
+        <bottom-margin>93</bottom-margin>
+      </page-margins>
+    </page-layout>
+    <system-layout>
+      <system-distance>92</system-distance>
+    </system-layout>
+    <appearance>
+      <line-width type="stem">0.9375</line-width>
+      <line-width type="beam">5</line-width>
+      <line-width type="staff">0.9375</line-width>
+      <line-width type="light barline">1.5625</line-width>
+      <line-width type="heavy barline">5</line-width>
+      <line-width type="leger">1.5625</line-width>
+      <line-width type="ending">1.5625</line-width>
+      <line-width type="wedge">1.25</line-width>
+      <line-width type="enclosure">0.9375</line-width>
+      <line-width type="tuplet bracket">1.25</line-width>
+      <line-width type="bracket">5</line-width>
+      <line-width type="dashes">1.5625</line-width>
+      <line-width type="extend">0.9375</line-width>
+      <line-width type="octave shift">1.5625</line-width>
+      <line-width type="pedal">1.5625</line-width>
+      <line-width type="slur middle">1.5625</line-width>
+      <line-width type="slur tip">0.625</line-width>
+      <line-width type="tie middle">1.5625</line-width>
+      <line-width type="tie tip">0.625</line-width>
+      <note-size type="cue">75</note-size>
+      <note-size type="grace">60</note-size>
+    </appearance>
+    <music-font font-family="Helsinki Std" font-size="18.1417" />
+    <word-font font-family="Times New Roman" font-size="10.063" />
+    <lyric-font font-family="Times New Roman" font-size="9.6378" />
+    <lyric-language xml:lang="en" />
+  </defaults>
+  <credit page="1">
+    <credit-words default-x="662" default-y="96" font-family="Times New Roman" font-style="normal" font-size="17.5748" font-weight="normal" justify="center" valign="middle">Lýs, milda ljós
+</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="100" default-y="133" font-family="Times New Roman" font-style="normal" font-size="7.3701" font-weight="normal" justify="left" valign="middle">T John H. Newman 1833 – Matthías Jochumsson – Vb. 1912
+L Charles H. Purday 1860 – BÞ 1912
+R Hymns ancient &amp; modern 1889</credit-words>
+  </credit>
+  <part-list>
+    <score-part id="P1">
+      <part-name>Soprano</part-name>
+      <score-instrument id="P1-I1">
+        <instrument-name>Solo Treble</instrument-name>
+        <virtual-instrument>
+          <virtual-library>General MIDI</virtual-library>
+          <virtual-name>Solo Treble</virtual-name>
+        </virtual-instrument>
+      </score-instrument>
+    </score-part>
+    <score-part id="P2">
+      <part-name>Alto</part-name>
+      <score-instrument id="P2-I1">
+        <instrument-name>Solo Treble</instrument-name>
+        <virtual-instrument>
+          <virtual-library>General MIDI</virtual-library>
+          <virtual-name>Solo Treble</virtual-name>
+        </virtual-instrument>
+      </score-instrument>
+    </score-part>
+    <score-part id="P3">
+      <part-name>Tenor</part-name>
+      <score-instrument id="P3-I1">
+        <instrument-name>Solo Treble</instrument-name>
+        <virtual-instrument>
+          <virtual-library>General MIDI</virtual-library>
+          <virtual-name>Solo Treble</virtual-name>
+        </virtual-instrument>
+      </score-instrument>
+    </score-part>
+    <score-part id="P4">
+      <part-name>Bass</part-name>
+      <score-instrument id="P4-I1">
+        <instrument-name>Solo Treble</instrument-name>
+        <virtual-instrument>
+          <virtual-library>General MIDI</virtual-library>
+          <virtual-name>Solo Treble</virtual-name>
+        </virtual-instrument>
+      </score-instrument>
+    </score-part>
+  </part-list>
+  <part id="P1">
+    <measure number="1" width="258">
+      <print new-page="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>0</left-margin>
+            <right-margin>0</right-margin>
+          </system-margins>
+          <top-system-distance>22</top-system-distance>
+        </system-layout>
+      <measure-numbering>measure</measure-numbering></print>
+      <attributes>
+        <divisions>256</divisions>
+        <key color="#000000">
+          <fifths>-1</fifths>
+          <mode>major</mode>
+        </key>
+        <time symbol="cut" color="#000000">
+          <beats>2</beats>
+          <beat-type>2</beat-type>
+        </time>
+        <staves>1</staves>
+        <clef number="1" color="#000000">
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+        <staff-details number="1" print-object="yes" />
+      </attributes>
+      <direction placement="above"><direction-type><metronome><beat-unit>half</beat-unit><per-minute>60</per-minute></metronome></direction-type><sound tempo="120" /></direction><direction>
+        <direction-type>
+          <words default-x="7" default-y="96" justify="left" valign="middle" font-family="Times New Roman" font-style="normal" font-size="25.6535" font-weight="normal">673</words>
+        </direction-type>
+        <voice>1</voice>
+        <staff>1</staff>
+      </direction>
+      <note color="#000000" default-x="91" default-y="10">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>1. Lýs,</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>2. Ég</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>3. Þú</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="168" default-y="10">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>mild</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>spurð</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>ljós,</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="213" default-y="10">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>a</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>i</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>sem</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="2" width="151">
+      <note color="#000000" default-x="15" default-y="12">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>768</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <dot />
+        <stem>up</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>ljós,</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>fyrr:</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>áv</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="106" default-y="10">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>í</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>Hvað</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>allt</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="3" width="195">
+      <note color="#000000" default-x="15" default-y="10">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>gegn</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>hjálp</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>lýs</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="60" default-y="5">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>um</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ar</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>a</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="105">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>þenn</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>heil</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>vild</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="150" default-y="5">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>an</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ög</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ir</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="4" width="182">
+      <note color="#000000" default-x="15" default-y="10">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>geim,</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>trú</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>mér,</text>
+        </lyric>
+      </note>
+      <note default-x="91">
+        <rest />
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+      <note color="#000000" default-x="136">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>mig</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>og</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>þú</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="5" width="168">
+      <note color="#000000" default-x="15" default-y="5">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>glep</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>henn</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>log</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="91" default-y="-5">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ur</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ar</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ar</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="6" width="168">
+      <note color="#000000" default-x="15">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>sýn</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>ljós?</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>enn,</text>
+        </lyric>
+      </note>
+      <note default-x="91">
+        <rest />
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+      </note>
+    </measure>
+    <measure number="7" width="244">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>0</left-margin>
+            <right-margin>0</right-margin>
+          </system-margins>
+          <system-distance>116</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <staff-details number="1" print-object="yes" />
+      </attributes>
+      <note color="#000000" default-x="73" default-y="10">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>því</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>Mér</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>í</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="151" default-y="10">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>nú</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>sýnd</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>gegn</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="197" default-y="10">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>er</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ist</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>um</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="8" width="154">
+      <note color="#000000" default-x="15" default-y="12">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>768</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <dot />
+        <stem>up</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>nótt</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>bjart</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>bár</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="107" default-y="10">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>og</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>en</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ur,</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="9" width="199">
+      <note color="#000000" default-x="15" default-y="10">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>harl</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>birt</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>brim</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="60" default-y="5">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>a</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>an</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>og</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="106">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>langt</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>þvarr</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>voð</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="153" default-y="5">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>er</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>og</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>middle</syllabic>
+          <text>a</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="10" width="185">
+      <note color="#000000" default-x="15" default-y="10">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>heim.</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>nú</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>sker.</text>
+        </lyric>
+      </note>
+      <note default-x="93">
+        <rest />
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+      <note color="#000000" default-x="139">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>Ó,</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>er</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>Nú</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="11" width="171">
+      <note color="#000000" default-x="15" default-y="5">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>hjálp</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>burt</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>birt</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="93" default-y="-5">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>in</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>mitt</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ir</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="12" width="171">
+      <note color="#000000" default-x="15">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>mín,</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>hrós.</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>senn.</text>
+        </lyric>
+      </note>
+      <note default-x="93">
+        <rest />
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+      </note>
+    </measure>
+    <measure number="13" width="320">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>0</left-margin>
+            <right-margin>0</right-margin>
+          </system-margins>
+          <system-distance>115</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <staff-details number="1" print-object="yes" />
+      </attributes>
+      <note color="#000000" default-x="73" default-y="5">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>styð</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>Ég</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>Og</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="186" default-y="5">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>þú</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>elt</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>ég</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="253" default-y="10">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>minn</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>i</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>finn</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="14" width="240">
+      <note color="#000000" default-x="15" default-y="13">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>fót,</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>skugg</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>aft</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="127" default-y="5">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>þótt</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>a,</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ur</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="15" width="281">
+      <note color="#000000" default-x="15" default-y="13">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>fet</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>fann</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>and</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="81" default-y="15">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>in</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>þó</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ans</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="148" default-y="10">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>ná</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>sjald</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>fögr</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="214" default-y="5">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>i</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>an</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>u</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="16" width="201" implicit="yes">
+      <note color="#000000" default-x="15" default-y="10">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>skammt</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>frið</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>dyr</text>
+        </lyric>
+      </note>
+      <note default-x="128">
+        <rest />
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+      <barline>
+        <bar-style>none</bar-style>
+      </barline>
+    </measure>
+    <measure number="17" width="81" implicit="yes">
+      <note color="#000000" default-x="15" default-y="13">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>ég</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>uns</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>og</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="18" width="317">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>0</left-margin>
+            <right-margin>0</right-margin>
+          </system-margins>
+          <system-distance>115</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <staff-details number="1" print-object="yes" />
+      </attributes>
+      <note color="#000000" default-x="73" default-y="17">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>feg</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>fá</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>engl</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="195" default-y="16">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>inn</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ráð</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>a</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="19" width="231">
+      <note color="#000000" default-x="15" default-y="11">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>768</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <dot />
+        <stem>up</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>verð</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>önd</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>þá</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="160" default-y="10">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>ef</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>in</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>sem</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="20" width="302">
+      <note color="#000000" default-x="15" default-y="16">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>á</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>sætt</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>barn</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="86" default-y="15">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>fram</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ist</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>ég</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="158" default-y="10">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>mið</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>Guð</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>þekkt</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="230" default-y="5">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ar</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>sinn</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>i</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="21" width="273">
+      <note color="#000000" default-x="15">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>samt.</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>við.</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>fyrr.</text>
+        </lyric>
+      </note>
+      <note default-x="136">
+        <rest />
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+      </note>
+      <barline>
+        <bar-style>light-heavy</bar-style>
+      </barline>
+    </measure>
+  </part>
+  <part id="P2">
+    <measure number="1" width="258">
+      <print new-page="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>0</left-margin>
+            <right-margin>0</right-margin>
+          </system-margins>
+          <top-system-distance>22</top-system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <divisions>256</divisions>
+        <key color="#000000">
+          <fifths>-1</fifths>
+          <mode>major</mode>
+        </key>
+        <time symbol="cut" color="#000000">
+          <beats>2</beats>
+          <beat-type>2</beat-type>
+        </time>
+        <staves>1</staves>
+        <clef number="1" color="#000000">
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+        <staff-details number="1" print-object="yes" />
+      </attributes>
+      <direction>
+        <direction-type>
+          <words default-x="7" default-y="96" justify="left" valign="middle" font-family="Times New Roman" font-style="normal" font-size="25.6535" font-weight="normal">673</words>
+        </direction-type>
+        <voice>1</voice>
+        <staff>1</staff>
+      </direction>
+      <note color="#000000" default-x="91" default-y="-62">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>1. Lýs,</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>2. Ég</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>3. Þú</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="168" default-y="-62">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>mild</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>spurð</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>ljós,</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="213" default-y="-62">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>a</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>i</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>sem</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="2" width="151">
+      <note color="#000000" default-x="15" default-y="-62">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>768</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <dot />
+        <stem>down</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>ljós,</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>fyrr:</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>áv</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="106" default-y="-62">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>í</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>Hvað</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>allt</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="3" width="195">
+      <note color="#000000" default-x="15" default-y="-67">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>gegn</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>hjálp</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>lýs</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="60" default-y="-67">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>um</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ar</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>a</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="105" default-y="-62">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>þenn</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>heil</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>vild</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="150" default-y="-67">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>an</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ög</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ir</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="4" width="182">
+      <note color="#000000" default-x="15" default-y="-62">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>geim,</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>trú</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>mér,</text>
+        </lyric>
+      </note>
+      <note print-object="no" default-x="91">
+        <rest />
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+      <note color="#000000" default-x="136" default-y="-87">
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>mig</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>og</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>þú</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="5" width="168">
+      <note color="#000000" default-x="15" default-y="-72">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>glep</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>henn</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>log</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="91" default-y="-77">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ur</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ar</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ar</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="6" width="168">
+      <note color="#000000" default-x="15" default-y="-77">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>sýn</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>ljós?</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>enn,</text>
+        </lyric>
+      </note>
+      <note print-object="no" default-x="91">
+        <rest />
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+      </note>
+    </measure>
+    <measure number="7" width="244">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>0</left-margin>
+            <right-margin>0</right-margin>
+          </system-margins>
+          <system-distance>116</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <staff-details number="1" print-object="yes" />
+      </attributes>
+      <note color="#000000" default-x="73" default-y="-62">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>því</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>Mér</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>í</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="151" default-y="-62">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>nú</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>sýnd</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>gegn</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="197" default-y="-62">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>er</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ist</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>um</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="8" width="154">
+      <note color="#000000" default-x="15" default-y="-62">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>768</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <dot />
+        <stem>down</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>nótt</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>bjart</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>bár</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="107" default-y="-62">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>og</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>en</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ur,</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="9" width="199">
+      <note color="#000000" default-x="15" default-y="-67">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>harl</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>birt</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>brim</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="60" default-y="-67">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>a</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>an</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>og</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="106" default-y="-62">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>langt</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>þvarr</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>voð</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="153" default-y="-67">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>er</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>og</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>middle</syllabic>
+          <text>a</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="10" width="185">
+      <note color="#000000" default-x="15" default-y="-62">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>heim.</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>nú</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>sker.</text>
+        </lyric>
+      </note>
+      <note print-object="no" default-x="93">
+        <rest />
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+      <note color="#000000" default-x="139" default-y="-87">
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>Ó,</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>er</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>Nú</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="11" width="171">
+      <note color="#000000" default-x="15" default-y="-72">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>hjálp</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>burt</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>birt</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="93" default-y="-77">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>in</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>mitt</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ir</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="12" width="171">
+      <note color="#000000" default-x="15" default-y="-77">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>mín,</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>hrós.</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>senn.</text>
+        </lyric>
+      </note>
+      <note print-object="no" default-x="93">
+        <rest />
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+      </note>
+    </measure>
+    <measure number="13" width="320">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>0</left-margin>
+            <right-margin>0</right-margin>
+          </system-margins>
+          <system-distance>115</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <staff-details number="1" print-object="yes" />
+      </attributes>
+      <note color="#000000" default-x="73" default-y="-67">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>styð</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>Ég</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>Og</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="186" default-y="-67">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>þú</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>elt</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>ég</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="253" default-y="-62">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>minn</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>i</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>finn</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="14" width="240">
+      <note color="#000000" default-x="15" default-y="-67">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>fót,</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>skugg</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>aft</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="127" default-y="-67">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>þótt</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>a,</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ur</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="15" width="281">
+      <note color="#000000" default-x="15" default-y="-62">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>fet</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>fann</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>and</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="81" default-y="-67">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>in</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>þó</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ans</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="148" default-y="-62">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>ná</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>sjald</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>fögr</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="214" default-y="-67">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>i</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>an</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>u</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="16" width="201" implicit="yes">
+      <note color="#000000" default-x="15" default-y="-62">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>skammt</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>frið</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>dyr</text>
+        </lyric>
+      </note>
+      <note default-x="128">
+        <rest />
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+      <barline>
+        <bar-style>none</bar-style>
+      </barline>
+    </measure>
+    <measure number="17" width="81" implicit="yes">
+      <note color="#000000" default-x="15" default-y="-62">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>ég</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>uns</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>og</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="18" width="317">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>0</left-margin>
+            <right-margin>0</right-margin>
+          </system-margins>
+          <system-distance>115</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <staff-details number="1" print-object="yes" />
+      </attributes>
+      <note color="#000000" default-x="73" default-y="-62">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>feg</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>fá</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>engl</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="195" default-y="-62">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>inn</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ráð</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>a</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="19" width="231">
+      <note color="#000000" default-x="15" default-y="-67">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>768</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <dot />
+        <stem>down</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>verð</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>önd</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>þá</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="160" default-y="-62">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>ef</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>in</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>sem</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="20" width="302">
+      <note color="#000000" default-x="15" default-y="-60">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>á</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>sætt</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>barn</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="86" default-y="-60">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>fram</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ist</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>ég</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="158" default-y="-62">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>mið</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>Guð</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>þekkt</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="230" default-y="-67">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ar</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>sinn</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>i</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="21" width="273">
+      <note color="#000000" default-x="15" default-y="-77">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>samt.</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>við.</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>fyrr.</text>
+        </lyric>
+      </note>
+      <note default-x="136">
+        <rest />
+        <duration>512</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>half</type>
+      </note>
+      <barline>
+        <bar-style>light-heavy</bar-style>
+      </barline>
+    </measure>
+  </part>
+  <part id="P3">
+    <measure number="1" width="258">
+      <print new-page="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>0</left-margin>
+            <right-margin>0</right-margin>
+          </system-margins>
+        </system-layout>
+        <staff-layout number="1">
+          <staff-distance>172</staff-distance>
+        </staff-layout>
+      </print>
+      <attributes>
+        <divisions>256</divisions>
+        <key color="#000000">
+          <fifths>-1</fifths>
+          <mode>major</mode>
+        </key>
+        <time symbol="cut" color="#000000">
+          <beats>2</beats>
+          <beat-type>2</beat-type>
+        </time>
+        <staves>1</staves>
+        <clef number="1" color="#000000">
+          <sign>F</sign>
+          <line>4</line>
+        </clef>
+        <staff-details number="1" print-object="yes" />
+      </attributes>
+      <note color="#000000" default-x="91" default-y="37">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>1. Lýs,</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>2. Ég</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>3. Þú</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="168" default-y="37">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>mild</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>spurð</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>ljós,</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="213" default-y="37">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>a</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>i</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>sem</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="2" width="151">
+      <note color="#000000" default-x="15" default-y="42">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>768</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <dot />
+        <stem>up</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>ljós,</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>fyrr:</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>áv</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="106" default-y="37">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>í</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>Hvað</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>allt</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="3" width="195">
+      <note color="#000000" default-x="15" default-y="37">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>gegn</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>hjálp</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>lýs</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="60" default-y="32">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>um</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ar</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>a</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="105" default-y="27">
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>þenn</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>heil</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>vild</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="150" default-y="22">
+        <pitch>
+          <step>G</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>an</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ög</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ir</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="4" width="182">
+      <note color="#000000" default-x="15" default-y="20">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>geim,</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>trú</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>mér,</text>
+        </lyric>
+      </note>
+      <note default-x="91">
+        <rest />
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+      <note color="#000000" default-x="136" default-y="20">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>mig</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>og</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>þú</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="5" width="168">
+      <note color="#000000" default-x="15" default-y="32">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>glep</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>henn</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>log</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="91" default-y="22">
+        <pitch>
+          <step>G</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ur</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ar</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ar</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="6" width="168">
+      <note color="#000000" default-x="15" default-y="27">
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>sýn</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>ljós?</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>enn,</text>
+        </lyric>
+      </note>
+      <note default-x="91">
+        <rest />
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+      </note>
+    </measure>
+    <measure number="7" width="244">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>0</left-margin>
+            <right-margin>0</right-margin>
+          </system-margins>
+        </system-layout>
+        <staff-layout number="1">
+          <staff-distance>197</staff-distance>
+        </staff-layout>
+      </print>
+      <attributes>
+        <staff-details number="1" print-object="yes" />
+      </attributes>
+      <note color="#000000" default-x="73" default-y="37">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>því</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>Mér</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>í</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="151" default-y="37">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>nú</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>sýnd</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>gegn</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="197" default-y="37">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>er</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ist</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>um</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="8" width="154">
+      <note color="#000000" default-x="15" default-y="42">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>768</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <dot />
+        <stem>up</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>nótt</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>bjart</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>bár</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="107" default-y="37">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>og</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>en</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ur,</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="9" width="199">
+      <note color="#000000" default-x="15" default-y="37">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>harl</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>birt</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>brim</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="60" default-y="32">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>a</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>an</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>og</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="106" default-y="27">
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>langt</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>þvarr</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>voð</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="153" default-y="22">
+        <pitch>
+          <step>G</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>er</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>og</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>middle</syllabic>
+          <text>a</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="10" width="185">
+      <note color="#000000" default-x="15" default-y="20">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>heim.</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>nú</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>sker.</text>
+        </lyric>
+      </note>
+      <note default-x="93">
+        <rest />
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+      <note color="#000000" default-x="139" default-y="20">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>Ó,</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>er</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>Nú</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="11" width="171">
+      <note color="#000000" default-x="15" default-y="32">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>hjálp</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>burt</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>birt</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="93" default-y="22">
+        <pitch>
+          <step>G</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>in</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>mitt</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ir</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="12" width="171">
+      <note color="#000000" default-x="15" default-y="27">
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>mín,</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>hrós.</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>senn.</text>
+        </lyric>
+      </note>
+      <note default-x="93">
+        <rest />
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+      </note>
+    </measure>
+    <measure number="13" width="320">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>0</left-margin>
+            <right-margin>0</right-margin>
+          </system-margins>
+        </system-layout>
+        <staff-layout number="1">
+          <staff-distance>160</staff-distance>
+        </staff-layout>
+      </print>
+      <attributes>
+        <staff-details number="1" print-object="yes" />
+      </attributes>
+      <note color="#000000" default-x="73" default-y="37">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>styð</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>Ég</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>Og</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="186" default-y="32">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>þú</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>elt</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>ég</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="253" default-y="27">
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>minn</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>i</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>finn</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="14" width="240">
+      <note color="#000000" default-x="15" default-y="22">
+        <pitch>
+          <step>G</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>fót,</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>skugg</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>aft</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="127" default-y="37">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>þótt</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>a,</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ur</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="15" width="281">
+      <note color="#000000" default-x="15" default-y="37">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>fet</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>fann</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>and</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="81" default-y="37">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>in</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>þó</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ans</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="148" default-y="37">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>ná</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>sjald</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>fögr</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="214" default-y="37">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>i</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>an</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>u</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="16" width="201" implicit="yes">
+      <note color="#000000" default-x="15" default-y="37">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>skammt</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>frið</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>dyr</text>
+        </lyric>
+      </note>
+      <note default-x="128">
+        <rest />
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+      <barline>
+        <bar-style>none</bar-style>
+      </barline>
+    </measure>
+    <measure number="17" width="81" implicit="yes">
+      <note color="#000000" default-x="15" default-y="37">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>ég</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>uns</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>og</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="18" width="317">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>0</left-margin>
+            <right-margin>0</right-margin>
+          </system-margins>
+        </system-layout>
+        <staff-layout number="1">
+          <staff-distance>170</staff-distance>
+        </staff-layout>
+      </print>
+      <attributes>
+        <staff-details number="1" print-object="yes" />
+      </attributes>
+      <note color="#000000" default-x="73" default-y="32">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>feg</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>fá</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>engl</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="195" default-y="37">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>inn</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ráð</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>a</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="19" width="231">
+      <note color="#000000" default-x="15" default-y="37">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>768</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <dot />
+        <stem>up</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>verð</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>önd</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>þá</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="160" default-y="37">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>ef</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>in</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>sem</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="20" width="302">
+      <note color="#000000" default-x="15" default-y="42">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>á</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>sætt</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>barn</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="86" default-y="42">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>fram</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ist</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>ég</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="158" default-y="37">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>mið</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>Guð</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>þekkt</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="230" default-y="32">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ar</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>sinn</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>i</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="21" width="273">
+      <note color="#000000" default-x="15" default-y="27">
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>samt.</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>við.</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>fyrr.</text>
+        </lyric>
+      </note>
+      <note default-x="136">
+        <rest />
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+      </note>
+      <barline>
+        <bar-style>light-heavy</bar-style>
+      </barline>
+    </measure>
+  </part>
+  <part id="P4">
+    <measure number="1" width="258">
+      <print new-page="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>0</left-margin>
+            <right-margin>0</right-margin>
+          </system-margins>
+        </system-layout>
+        <staff-layout number="1">
+          <staff-distance>172</staff-distance>
+        </staff-layout>
+      </print>
+      <attributes>
+        <divisions>256</divisions>
+        <key color="#000000">
+          <fifths>-1</fifths>
+          <mode>major</mode>
+        </key>
+        <time symbol="cut" color="#000000">
+          <beats>2</beats>
+          <beat-type>2</beat-type>
+        </time>
+        <staves>1</staves>
+        <clef number="1" color="#000000">
+          <sign>F</sign>
+          <line>4</line>
+        </clef>
+        <staff-details number="1" print-object="yes" />
+      </attributes>
+      <note color="#000000" default-x="91" default-y="-45">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>1. Lýs,</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>2. Ég</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>3. Þú</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="168" default-y="-45">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>mild</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>spurð</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>ljós,</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="213" default-y="-45">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>a</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>i</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>sem</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="2" width="151">
+      <note color="#000000" default-x="15" default-y="-45">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>768</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <dot />
+        <stem>down</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>ljós,</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>fyrr:</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>áv</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="106" default-y="-45">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>í</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>Hvað</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>allt</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="3" width="195">
+      <note color="#000000" default-x="15" default-y="-57">
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>gegn</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>hjálp</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>lýs</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="60" default-y="-57">
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>um</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ar</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>a</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="105" default-y="-57">
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>þenn</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>heil</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>vild</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="150" default-y="-57">
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>an</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ög</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ir</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="4" width="182">
+      <note color="#000000" default-x="15" default-y="-45">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>geim,</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>trú</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>mér,</text>
+        </lyric>
+      </note>
+      <note default-x="91">
+        <rest />
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+      <note color="#000000" default-x="136" default-y="-55">
+        <pitch>
+          <step>D</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>mig</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>og</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>þú</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="5" width="168">
+      <note color="#000000" default-x="15" default-y="-60">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>glep</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>henn</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>log</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="91" default-y="-57">
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ur</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ar</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ar</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="6" width="168">
+      <note color="#000000" default-x="15" default-y="-45">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric default-y="-108" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>sýn</text>
+        </lyric>
+        <lyric default-y="-134" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>ljós?</text>
+        </lyric>
+        <lyric default-y="-159" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>enn,</text>
+        </lyric>
+      </note>
+      <note print-object="no" default-x="91">
+        <rest />
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+      </note>
+    </measure>
+    <measure number="7" width="244">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>0</left-margin>
+            <right-margin>0</right-margin>
+          </system-margins>
+        </system-layout>
+        <staff-layout number="1">
+          <staff-distance>197</staff-distance>
+        </staff-layout>
+      </print>
+      <attributes>
+        <staff-details number="1" print-object="yes" />
+      </attributes>
+      <note color="#000000" default-x="73" default-y="-45">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>því</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>Mér</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>í</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="151" default-y="-45">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>nú</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>sýnd</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>gegn</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="197" default-y="-45">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>er</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ist</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>um</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="8" width="154">
+      <note color="#000000" default-x="15" default-y="-45">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>768</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <dot />
+        <stem>down</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>nótt</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>bjart</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>bár</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="107" default-y="-45">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>og</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>en</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ur,</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="9" width="199">
+      <note color="#000000" default-x="15" default-y="-57">
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>harl</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>birt</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>brim</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="60" default-y="-57">
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>a</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>an</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>og</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="106" default-y="-57">
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>langt</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>þvarr</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>voð</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="153" default-y="-57">
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>er</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>og</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>middle</syllabic>
+          <text>a</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="10" width="185">
+      <note color="#000000" default-x="15" default-y="-45">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>heim.</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>nú</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>sker.</text>
+        </lyric>
+      </note>
+      <note default-x="93">
+        <rest />
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+      <note color="#000000" default-x="139" default-y="-55">
+        <pitch>
+          <step>D</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>Ó,</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>er</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>Nú</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="11" width="171">
+      <note color="#000000" default-x="15" default-y="-60">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>hjálp</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>burt</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>birt</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="93" default-y="-57">
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>in</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>mitt</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ir</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="12" width="171">
+      <note color="#000000" default-x="15" default-y="-45">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric default-y="-111" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>mín,</text>
+        </lyric>
+        <lyric default-y="-139" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>hrós.</text>
+        </lyric>
+        <lyric default-y="-164" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>senn.</text>
+        </lyric>
+      </note>
+      <note print-object="no" default-x="93">
+        <rest />
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+      </note>
+    </measure>
+    <measure number="13" width="320">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>0</left-margin>
+            <right-margin>0</right-margin>
+          </system-margins>
+        </system-layout>
+        <staff-layout number="1">
+          <staff-distance>160</staff-distance>
+        </staff-layout>
+      </print>
+      <attributes>
+        <staff-details number="1" print-object="yes" />
+      </attributes>
+      <note color="#000000" default-x="73" default-y="-57">
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>styð</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>Ég</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>Og</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="186" default-y="-57">
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>þú</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>elt</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>ég</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="253" default-y="-57">
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>minn</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>i</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>finn</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="14" width="240">
+      <note color="#000000" default-x="15" default-y="-57">
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>fót,</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>skugg</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>aft</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="127" default-y="-30">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>þótt</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>a,</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ur</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="15" width="281">
+      <note color="#000000" default-x="15" default-y="-35">
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>fet</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>fann</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>and</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="81" default-y="-40">
+        <pitch>
+          <step>G</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>in</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>þó</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ans</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="148" default-y="-45">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>ná</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>sjald</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>fögr</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="214" default-y="-57">
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>i</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>an</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>u</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="16" width="201" implicit="yes">
+      <note color="#000000" default-x="15" default-y="-45">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>skammt</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>frið</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>dyr</text>
+        </lyric>
+      </note>
+      <note default-x="128">
+        <rest />
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+      <barline>
+        <bar-style>none</bar-style>
+      </barline>
+    </measure>
+    <measure number="17" width="81" implicit="yes">
+      <note color="#000000" default-x="15" default-y="-35">
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-88" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>ég</text>
+        </lyric>
+        <lyric default-y="-113" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>uns</text>
+        </lyric>
+        <lyric default-y="-138" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>og</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="18" width="317">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>0</left-margin>
+            <right-margin>0</right-margin>
+          </system-margins>
+        </system-layout>
+        <staff-layout number="1">
+          <staff-distance>170</staff-distance>
+        </staff-layout>
+      </print>
+      <attributes>
+        <staff-details number="1" print-object="yes" />
+      </attributes>
+      <note color="#000000" default-x="73" default-y="-30">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>feg</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>fá</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>engl</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="195" default-y="-35">
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>inn</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ráð</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>a</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="19" width="231">
+      <note color="#000000" default-x="15" default-y="-40">
+        <pitch>
+          <step>G</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>768</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <dot />
+        <stem>down</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>verð</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>önd</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>þá</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="160" default-y="-45">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>ef</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>in</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>sem</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="20" width="302">
+      <note color="#000000" default-x="15" default-y="-60">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>á</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>sætt</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>barn</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="86" default-y="-60">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>fram</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ist</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>ég</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="158" default-y="-57">
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>mið</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>Guð</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>begin</syllabic>
+          <text>þekkt</text>
+        </lyric>
+      </note>
+      <note color="#000000" default-x="230" default-y="-57">
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>256</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>end</syllabic>
+          <text>ar</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>sinn</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>end</syllabic>
+          <text>i</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="21" width="273">
+      <note color="#000000" default-x="15" default-y="-45">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric default-y="-95" number="1" color="#000000">
+          <syllabic>single</syllabic>
+          <text>samt.</text>
+        </lyric>
+        <lyric default-y="-120" number="2" color="#000000">
+          <syllabic>single</syllabic>
+          <text>við.</text>
+        </lyric>
+        <lyric default-y="-145" number="3" color="#000000">
+          <syllabic>single</syllabic>
+          <text>fyrr.</text>
+        </lyric>
+      </note>
+      <note default-x="136">
+        <rest />
+        <duration>512</duration>
+        <instrument id="P2-I1" />
+        <voice>1</voice>
+        <type>half</type>
+      </note>
+      <barline>
+        <bar-style>light-heavy</bar-style>
+      </barline>
+    </measure>
+  </part>
+</score-partwise>

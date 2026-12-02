@@ -1,0 +1,3076 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 3.1 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="3.1">
+  <work><work-title>Kom, lát oss syngja söng</work-title></work>
+  <identification>
+    <creator type="lyricist">T Carlos Rosas, 1976 – Kristján Valur Ingólfsson 2006 – Vb. 2013</creator>
+    <creator type="composer">L Carlos Rosas, 1976 – Vb. 2013</creator>
+    <creator type="arranger">H Carlos Rosas</creator>
+    <encoding><software>hand transcription from the Sálmabók PDF</software></encoding>
+  </identification>
+  <part-list>
+    <score-part id="P1"><part-name>Soprano</part-name></score-part>
+    <score-part id="P2"><part-name>Alto</part-name></score-part>
+    <score-part id="P3"><part-name>Tenor</part-name></score-part>
+    <score-part id="P4"><part-name>Bass</part-name></score-part>
+  </part-list>
+  <part id="P1">
+    <measure number="0" implicit="yes">
+      <print><measure-numbering>measure</measure-numbering></print>
+      <attributes><divisions>2</divisions><key><fifths>-1</fifths></key><time><beats>6</beats><beat-type>8</beat-type></time><clef><sign>G</sign><line>2</line></clef></attributes>
+      <direction placement="above"><direction-type><metronome><beat-unit>quarter</beat-unit><beat-unit-dot/><per-minute>60</per-minute></metronome></direction-type><sound tempo="90"/></direction>
+      <barline location="left"><bar-style>heavy-light</bar-style><repeat direction="forward"/></barline>
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>1. Kom,</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>2. Kom,</text></lyric>
+      </note>
+    </measure>
+    <measure number="1">
+      <note>
+        <pitch><step>D</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>lát</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>lát</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>oss</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>oss</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>syngj</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>syngj</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>end</syllabic><text>a</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>a</text></lyric>
+      </note>
+    </measure>
+    <measure number="2">
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>3</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>single</syllabic><text>söng,</text><extend/></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>sálm,</text><extend/></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>þann</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>þann</text></lyric>
+      </note>
+    </measure>
+    <measure number="3">
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>söng</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>sálm</text></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>til</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>til</text></lyric>
+      </note>
+      <note>
+        <pitch><step>G</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>dýrð</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>þakk</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>end</syllabic><text>ar</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>ar</text></lyric>
+      </note>
+    </measure>
+    <measure number="4">
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>Drottn</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>Drottn</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>end</syllabic><text>i.</text><extend/></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>i.</text><extend/></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>Hver</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>Vort</text></lyric>
+      </note>
+    </measure>
+    <measure number="5">
+      <note>
+        <pitch><step>C</step><alter>1</alter><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <accidental>sharp</accidental>
+        <lyric number="1"><syllabic>begin</syllabic><text>morg</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>ljóð</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><alter>1</alter><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>sharp</accidental>
+        <lyric number="1"><syllabic>end</syllabic><text>unn</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>skal</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>mikl</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>ber</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>end</syllabic><text>ar</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>a</text></lyric>
+      </note>
+    </measure>
+    <measure number="6">
+      <note>
+        <pitch><step>G</step><octave>4</octave></pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <lyric number="1"><syllabic>single</syllabic><text>hann</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>boð</text></lyric>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>og</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>um</text></lyric>
+      </note>
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+      </note>
+    </measure>
+    <measure number="7">
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>mátt</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>bless</text></lyric>
+      </note>
+      <note>
+        <pitch><step>G</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>hans</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>un</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>elsk</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>hans</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>middle</syllabic><text>u</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>og</text></lyric>
+      </note>
+    </measure>
+    <measure number="8">
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>middle</syllabic><text>verk</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>elsk</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>end</syllabic><text>a.</text><extend/></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>u.</text><extend/></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>Hann</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>Nú</text></lyric>
+      </note>
+    </measure>
+    <measure number="9">
+      <note>
+        <pitch><step>D</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>skap</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>fagn</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>end</syllabic><text>ar</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>i</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ský</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>fjöll</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>og</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>og</text></lyric>
+      </note>
+    </measure>
+    <measure number="10">
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>3</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>single</syllabic><text>haf</text><extend/></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>gil</text><extend/></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>og</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>því</text></lyric>
+      </note>
+    </measure>
+    <measure number="11">
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>skreyt</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>fað</text></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>end</syllabic><text>ir</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>ir</text></lyric>
+      </note>
+      <note>
+        <pitch><step>G</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>sól</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>vor</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>og</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>sem</text></lyric>
+      </note>
+    </measure>
+    <measure number="12">
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>stjörn</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>skap</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>end</syllabic><text>ur</text><extend/></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>ar,</text><extend/></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>og</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>hann</text></lyric>
+      </note>
+    </measure>
+    <measure number="13">
+      <note>
+        <pitch><step>C</step><alter>1</alter><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <accidental>sharp</accidental>
+        <lyric number="1"><syllabic>begin</syllabic><text>all</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>býr</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><alter>1</alter><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>sharp</accidental>
+        <lyric number="1"><syllabic>end</syllabic><text>ur</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>með</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>heims</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>oss</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>end</syllabic><text>ins</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>á</text></lyric>
+      </note>
+    </measure>
+    <measure number="14">
+      <note>
+        <pitch><step>G</step><octave>4</octave></pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <lyric number="1"><syllabic>single</syllabic><text>her</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>jörð</text></lyric>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>með</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>og</text></lyric>
+      </note>
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+      </note>
+    </measure>
+    <measure number="15">
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>hon</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>breyt</text></lyric>
+      </note>
+      <note>
+        <pitch><step>G</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>end</syllabic><text>um</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>ir</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ann</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>tapi'</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>sér</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>í</text></lyric>
+      </note>
+    </measure>
+    <measure number="16">
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>hvíld</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>sig</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>end</syllabic><text>ar.</text><extend/></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>ur.</text><extend/></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+    </measure>
+    <measure number="17">
+      <note>
+        <pitch><step>D</step><octave>5</octave></pitch>
+        <duration>3</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>begin</syllabic><text>Hal</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>Hal</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>5</octave></pitch>
+        <duration>2</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>5</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>middle</syllabic><text>le</text></lyric>
+        <lyric number="2"><syllabic>middle</syllabic><text>le</text></lyric>
+      </note>
+    </measure>
+    <measure number="18">
+      <note>
+        <pitch><step>C</step><octave>5</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>middle</syllabic><text>lú</text></lyric>
+        <lyric number="2"><syllabic>middle</syllabic><text>lú</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><octave>5</octave></pitch>
+        <duration>2</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>end</syllabic><text>ja!</text><extend/></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>ja!</text><extend/></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><octave>5</octave></pitch>
+        <duration>1</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+    </measure>
+    <measure number="19">
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch>
+        <duration>3</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>begin</syllabic><text>Hal</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>Hal</text></lyric>
+      </note>
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch>
+        <duration>2</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>middle</syllabic><text>le</text></lyric>
+        <lyric number="2"><syllabic>middle</syllabic><text>le</text></lyric>
+      </note>
+    </measure>
+    <measure number="20">
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>middle</syllabic><text>lú</text></lyric>
+        <lyric number="2"><syllabic>middle</syllabic><text>lú</text></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>end</syllabic><text>ja!</text><extend/></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>ja!</text><extend/></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>Syng</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>Syng</text></lyric>
+      </note>
+    </measure>
+    <measure number="21">
+      <note>
+        <pitch><step>G</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>hátt</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>hátt</text></lyric>
+      </note>
+      <note>
+        <pitch><step>G</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>og</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>og</text></lyric>
+      </note>
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>heiðr</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>heiðr</text></lyric>
+      </note>
+      <note>
+        <pitch><step>G</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>end</syllabic><text>a</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>a</text></lyric>
+      </note>
+    </measure>
+    <measure number="22">
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <lyric number="1"><syllabic>single</syllabic><text>Guð.</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>Guð.</text></lyric>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>D</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>Hal</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>Hal</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>middle</syllabic><text>le</text></lyric>
+        <lyric number="2"><syllabic>middle</syllabic><text>le</text></lyric>
+      </note>
+    </measure>
+    <measure number="23">
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <lyric number="1"><syllabic>middle</syllabic><text>lú</text></lyric>
+        <lyric number="2"><syllabic>middle</syllabic><text>lú</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><alter>1</alter><octave>4</octave></pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <accidental>sharp</accidental>
+      </note>
+    </measure>
+    <measure number="24" implicit="yes">
+      <note>
+        <pitch><step>D</step><octave>4</octave></pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <lyric number="1"><syllabic>end</syllabic><text>ja.</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>ja.</text></lyric>
+      </note>
+      <note><rest/><duration>2</duration><voice>1</voice><type>quarter</type></note>
+      <barline location="right"><bar-style>light-heavy</bar-style><repeat direction="backward" times="2"/></barline>
+    </measure>
+  </part>
+  <part id="P2">
+    <measure number="0" implicit="yes">
+      <print><measure-numbering>measure</measure-numbering></print>
+      <attributes><divisions>2</divisions><key><fifths>-1</fifths></key><time><beats>6</beats><beat-type>8</beat-type></time><clef><sign>G</sign><line>2</line></clef></attributes>
+      <barline location="left"><bar-style>heavy-light</bar-style><repeat direction="forward"/></barline>
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>1. Kom,</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>2. Kom,</text></lyric>
+      </note>
+    </measure>
+    <measure number="1">
+      <note>
+        <pitch><step>D</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>lát</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>lát</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>oss</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>oss</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>syngj</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>syngj</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>end</syllabic><text>a</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>a</text></lyric>
+      </note>
+    </measure>
+    <measure number="2">
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>3</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>single</syllabic><text>söng,</text><extend/></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>sálm,</text><extend/></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>þann</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>þann</text></lyric>
+      </note>
+    </measure>
+    <measure number="3">
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>söng</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>sálm</text></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>til</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>til</text></lyric>
+      </note>
+      <note>
+        <pitch><step>G</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>dýrð</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>þakk</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>end</syllabic><text>ar</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>ar</text></lyric>
+      </note>
+    </measure>
+    <measure number="4">
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>Drottn</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>Drottn</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>end</syllabic><text>i.</text><extend/></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>i.</text><extend/></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>Hver</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>Vort</text></lyric>
+      </note>
+    </measure>
+    <measure number="5">
+      <note>
+        <pitch><step>C</step><alter>1</alter><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <accidental>sharp</accidental>
+        <lyric number="1"><syllabic>begin</syllabic><text>morg</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>ljóð</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><alter>1</alter><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>sharp</accidental>
+        <lyric number="1"><syllabic>end</syllabic><text>unn</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>skal</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>mikl</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>ber</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>end</syllabic><text>ar</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>a</text></lyric>
+      </note>
+    </measure>
+    <measure number="6">
+      <note>
+        <pitch><step>G</step><octave>4</octave></pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <lyric number="1"><syllabic>single</syllabic><text>hann</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>boð</text></lyric>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>og</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>um</text></lyric>
+      </note>
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+      </note>
+    </measure>
+    <measure number="7">
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>mátt</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>bless</text></lyric>
+      </note>
+      <note>
+        <pitch><step>G</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>hans</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>un</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>elsk</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>hans</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>middle</syllabic><text>u</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>og</text></lyric>
+      </note>
+    </measure>
+    <measure number="8">
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>middle</syllabic><text>verk</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>elsk</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>end</syllabic><text>a.</text><extend/></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>u.</text><extend/></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>Hann</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>Nú</text></lyric>
+      </note>
+    </measure>
+    <measure number="9">
+      <note>
+        <pitch><step>D</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>skap</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>fagn</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>end</syllabic><text>ar</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>i</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ský</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>fjöll</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>og</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>og</text></lyric>
+      </note>
+    </measure>
+    <measure number="10">
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>3</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>single</syllabic><text>haf</text><extend/></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>gil</text><extend/></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>og</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>því</text></lyric>
+      </note>
+    </measure>
+    <measure number="11">
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>skreyt</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>fað</text></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>end</syllabic><text>ir</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>ir</text></lyric>
+      </note>
+      <note>
+        <pitch><step>G</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>sól</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>vor</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>og</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>sem</text></lyric>
+      </note>
+    </measure>
+    <measure number="12">
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>stjörn</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>skap</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>end</syllabic><text>ur</text><extend/></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>ar,</text><extend/></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>og</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>hann</text></lyric>
+      </note>
+    </measure>
+    <measure number="13">
+      <note>
+        <pitch><step>C</step><alter>1</alter><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <accidental>sharp</accidental>
+        <lyric number="1"><syllabic>begin</syllabic><text>all</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>býr</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><alter>1</alter><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>sharp</accidental>
+        <lyric number="1"><syllabic>end</syllabic><text>ur</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>með</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>heims</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>oss</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>end</syllabic><text>ins</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>á</text></lyric>
+      </note>
+    </measure>
+    <measure number="14">
+      <note>
+        <pitch><step>G</step><octave>4</octave></pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <lyric number="1"><syllabic>single</syllabic><text>her</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>jörð</text></lyric>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>með</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>og</text></lyric>
+      </note>
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+      </note>
+    </measure>
+    <measure number="15">
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>hon</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>breyt</text></lyric>
+      </note>
+      <note>
+        <pitch><step>G</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>end</syllabic><text>um</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>ir</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ann</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>tapi'</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>sér</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>í</text></lyric>
+      </note>
+    </measure>
+    <measure number="16">
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>hvíld</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>sig</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>end</syllabic><text>ar.</text><extend/></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>ur.</text><extend/></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+    </measure>
+    <measure number="17">
+      <note>
+        <pitch><step>D</step><octave>5</octave></pitch>
+        <duration>3</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>begin</syllabic><text>Hal</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>Hal</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>5</octave></pitch>
+        <duration>2</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>5</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>middle</syllabic><text>le</text></lyric>
+        <lyric number="2"><syllabic>middle</syllabic><text>le</text></lyric>
+      </note>
+    </measure>
+    <measure number="18">
+      <note>
+        <pitch><step>C</step><octave>5</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>middle</syllabic><text>lú</text></lyric>
+        <lyric number="2"><syllabic>middle</syllabic><text>lú</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><octave>5</octave></pitch>
+        <duration>2</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>end</syllabic><text>ja!</text><extend/></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>ja!</text><extend/></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><octave>5</octave></pitch>
+        <duration>1</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+    </measure>
+    <measure number="19">
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch>
+        <duration>3</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>begin</syllabic><text>Hal</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>Hal</text></lyric>
+      </note>
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch>
+        <duration>2</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>middle</syllabic><text>le</text></lyric>
+        <lyric number="2"><syllabic>middle</syllabic><text>le</text></lyric>
+      </note>
+    </measure>
+    <measure number="20">
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>middle</syllabic><text>lú</text></lyric>
+        <lyric number="2"><syllabic>middle</syllabic><text>lú</text></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>end</syllabic><text>ja!</text><extend/></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>ja!</text><extend/></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>Syng</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>Syng</text></lyric>
+      </note>
+    </measure>
+    <measure number="21">
+      <note>
+        <pitch><step>G</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>hátt</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>hátt</text></lyric>
+      </note>
+      <note>
+        <pitch><step>G</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>og</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>og</text></lyric>
+      </note>
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>heiðr</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>heiðr</text></lyric>
+      </note>
+      <note>
+        <pitch><step>G</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>end</syllabic><text>a</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>a</text></lyric>
+      </note>
+    </measure>
+    <measure number="22">
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <lyric number="1"><syllabic>single</syllabic><text>Guð.</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>Guð.</text></lyric>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>D</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>Hal</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>Hal</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>middle</syllabic><text>le</text></lyric>
+        <lyric number="2"><syllabic>middle</syllabic><text>le</text></lyric>
+      </note>
+    </measure>
+    <measure number="23">
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <lyric number="1"><syllabic>middle</syllabic><text>lú</text></lyric>
+        <lyric number="2"><syllabic>middle</syllabic><text>lú</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><alter>1</alter><octave>4</octave></pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <accidental>sharp</accidental>
+      </note>
+    </measure>
+    <measure number="24" implicit="yes">
+      <note>
+        <pitch><step>D</step><octave>4</octave></pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <lyric number="1"><syllabic>end</syllabic><text>ja.</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>ja.</text></lyric>
+      </note>
+      <note><rest/><duration>2</duration><voice>1</voice><type>quarter</type></note>
+      <barline location="right"><bar-style>light-heavy</bar-style><repeat direction="backward" times="2"/></barline>
+    </measure>
+  </part>
+  <part id="P3">
+    <measure number="0" implicit="yes">
+      <print><measure-numbering>measure</measure-numbering></print>
+      <attributes><divisions>2</divisions><key><fifths>-1</fifths></key><time><beats>6</beats><beat-type>8</beat-type></time><clef><sign>G</sign><line>2</line><clef-octave-change>-1</clef-octave-change></clef></attributes>
+      <barline location="left"><bar-style>heavy-light</bar-style><repeat direction="forward"/></barline>
+      <note>
+        <pitch><step>A</step><octave>2</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>1. Kom,</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>2. Kom,</text></lyric>
+      </note>
+    </measure>
+    <measure number="1">
+      <note>
+        <pitch><step>D</step><octave>3</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>lát</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>lát</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>oss</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>oss</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>3</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>syngj</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>syngj</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>end</syllabic><text>a</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>a</text></lyric>
+      </note>
+    </measure>
+    <measure number="2">
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>3</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>single</syllabic><text>söng,</text><extend/></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>sálm,</text><extend/></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>þann</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>þann</text></lyric>
+      </note>
+    </measure>
+    <measure number="3">
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>3</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>söng</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>sálm</text></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>til</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>til</text></lyric>
+      </note>
+      <note>
+        <pitch><step>G</step><octave>3</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>dýrð</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>þakk</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>end</syllabic><text>ar</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>ar</text></lyric>
+      </note>
+    </measure>
+    <measure number="4">
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>Drottn</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>Drottn</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>3</octave></pitch>
+        <duration>2</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>end</syllabic><text>i.</text><extend/></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>i.</text><extend/></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>A</step><octave>2</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>Hver</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>Vort</text></lyric>
+      </note>
+    </measure>
+    <measure number="5">
+      <note>
+        <pitch><step>C</step><alter>1</alter><octave>3</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <accidental>sharp</accidental>
+        <lyric number="1"><syllabic>begin</syllabic><text>morg</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>ljóð</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><alter>1</alter><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>sharp</accidental>
+        <lyric number="1"><syllabic>end</syllabic><text>unn</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>skal</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>3</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>mikl</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>ber</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>end</syllabic><text>ar</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>a</text></lyric>
+      </note>
+    </measure>
+    <measure number="6">
+      <note>
+        <pitch><step>G</step><octave>3</octave></pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <lyric number="1"><syllabic>single</syllabic><text>hann</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>boð</text></lyric>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>og</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>um</text></lyric>
+      </note>
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+      </note>
+    </measure>
+    <measure number="7">
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>mátt</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>bless</text></lyric>
+      </note>
+      <note>
+        <pitch><step>G</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>hans</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>un</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>3</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>elsk</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>hans</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>middle</syllabic><text>u</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>og</text></lyric>
+      </note>
+    </measure>
+    <measure number="8">
+      <note>
+        <pitch><step>E</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>middle</syllabic><text>verk</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>elsk</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>3</octave></pitch>
+        <duration>2</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>end</syllabic><text>a.</text><extend/></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>u.</text><extend/></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>A</step><octave>2</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>Hann</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>Nú</text></lyric>
+      </note>
+    </measure>
+    <measure number="9">
+      <note>
+        <pitch><step>D</step><octave>3</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>skap</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>fagn</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>end</syllabic><text>ar</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>i</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>3</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ský</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>fjöll</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>og</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>og</text></lyric>
+      </note>
+    </measure>
+    <measure number="10">
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>3</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>single</syllabic><text>haf</text><extend/></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>gil</text><extend/></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>og</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>því</text></lyric>
+      </note>
+    </measure>
+    <measure number="11">
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>3</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>skreyt</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>fað</text></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>end</syllabic><text>ir</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>ir</text></lyric>
+      </note>
+      <note>
+        <pitch><step>G</step><octave>3</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>sól</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>vor</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>og</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>sem</text></lyric>
+      </note>
+    </measure>
+    <measure number="12">
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>stjörn</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>skap</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>3</octave></pitch>
+        <duration>2</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>end</syllabic><text>ur</text><extend/></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>ar,</text><extend/></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>A</step><octave>2</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>og</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>hann</text></lyric>
+      </note>
+    </measure>
+    <measure number="13">
+      <note>
+        <pitch><step>C</step><alter>1</alter><octave>3</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <accidental>sharp</accidental>
+        <lyric number="1"><syllabic>begin</syllabic><text>all</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>býr</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><alter>1</alter><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>sharp</accidental>
+        <lyric number="1"><syllabic>end</syllabic><text>ur</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>með</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>3</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>heims</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>oss</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>end</syllabic><text>ins</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>á</text></lyric>
+      </note>
+    </measure>
+    <measure number="14">
+      <note>
+        <pitch><step>G</step><octave>3</octave></pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <lyric number="1"><syllabic>single</syllabic><text>her</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>jörð</text></lyric>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>með</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>og</text></lyric>
+      </note>
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+      </note>
+    </measure>
+    <measure number="15">
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>hon</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>breyt</text></lyric>
+      </note>
+      <note>
+        <pitch><step>G</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>end</syllabic><text>um</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>ir</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>3</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ann</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>tapi'</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>sér</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>í</text></lyric>
+      </note>
+    </measure>
+    <measure number="16">
+      <note>
+        <pitch><step>E</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>hvíld</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>sig</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>3</octave></pitch>
+        <duration>2</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>end</syllabic><text>ar.</text><extend/></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>ur.</text><extend/></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+    </measure>
+    <measure number="17">
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>3</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>begin</syllabic><text>Hal</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>Hal</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>middle</syllabic><text>le</text></lyric>
+        <lyric number="2"><syllabic>middle</syllabic><text>le</text></lyric>
+      </note>
+    </measure>
+    <measure number="18">
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>middle</syllabic><text>lú</text></lyric>
+        <lyric number="2"><syllabic>middle</syllabic><text>lú</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>end</syllabic><text>ja!</text><extend/></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>ja!</text><extend/></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+    </measure>
+    <measure number="19">
+      <note>
+        <pitch><step>D</step><octave>4</octave></pitch>
+        <duration>3</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>begin</syllabic><text>Hal</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>Hal</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>middle</syllabic><text>le</text></lyric>
+        <lyric number="2"><syllabic>middle</syllabic><text>le</text></lyric>
+      </note>
+    </measure>
+    <measure number="20">
+      <note>
+        <pitch><step>C</step><alter>1</alter><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>sharp</accidental>
+        <lyric number="1"><syllabic>middle</syllabic><text>lú</text></lyric>
+        <lyric number="2"><syllabic>middle</syllabic><text>lú</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><alter>1</alter><octave>4</octave></pitch>
+        <duration>2</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <accidental>sharp</accidental>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>end</syllabic><text>ja!</text><extend/></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>ja!</text><extend/></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><alter>1</alter><octave>4</octave></pitch>
+        <duration>1</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>sharp</accidental>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>C</step><alter>1</alter><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>sharp</accidental>
+        <lyric number="1"><syllabic>single</syllabic><text>Syng</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>Syng</text></lyric>
+      </note>
+    </measure>
+    <measure number="21">
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>3</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>hátt</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>hátt</text></lyric>
+      </note>
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>og</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>og</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>heiðr</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>heiðr</text></lyric>
+      </note>
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>end</syllabic><text>a</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>a</text></lyric>
+      </note>
+    </measure>
+    <measure number="22">
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <lyric number="1"><syllabic>single</syllabic><text>Guð.</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>Guð.</text></lyric>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>F</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>Hal</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>Hal</text></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>middle</syllabic><text>le</text></lyric>
+        <lyric number="2"><syllabic>middle</syllabic><text>le</text></lyric>
+      </note>
+    </measure>
+    <measure number="23">
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <lyric number="1"><syllabic>middle</syllabic><text>lú</text></lyric>
+        <lyric number="2"><syllabic>middle</syllabic><text>lú</text></lyric>
+      </note>
+      <note>
+        <pitch><step>G</step><octave>3</octave></pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+      </note>
+    </measure>
+    <measure number="24" implicit="yes">
+      <note>
+        <pitch><step>F</step><octave>3</octave></pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <lyric number="1"><syllabic>end</syllabic><text>ja.</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>ja.</text></lyric>
+      </note>
+      <note><rest/><duration>2</duration><voice>1</voice><type>quarter</type></note>
+      <barline location="right"><bar-style>light-heavy</bar-style><repeat direction="backward" times="2"/></barline>
+    </measure>
+  </part>
+  <part id="P4">
+    <measure number="0" implicit="yes">
+      <print><measure-numbering>measure</measure-numbering></print>
+      <attributes><divisions>2</divisions><key><fifths>-1</fifths></key><time><beats>6</beats><beat-type>8</beat-type></time><clef><sign>F</sign><line>4</line></clef></attributes>
+      <barline location="left"><bar-style>heavy-light</bar-style><repeat direction="forward"/></barline>
+      <note>
+        <pitch><step>A</step><octave>2</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>1. Kom,</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>2. Kom,</text></lyric>
+      </note>
+    </measure>
+    <measure number="1">
+      <note>
+        <pitch><step>D</step><octave>3</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>lát</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>lát</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>oss</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>oss</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>3</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>syngj</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>syngj</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>end</syllabic><text>a</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>a</text></lyric>
+      </note>
+    </measure>
+    <measure number="2">
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>3</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>single</syllabic><text>söng,</text><extend/></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>sálm,</text><extend/></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>þann</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>þann</text></lyric>
+      </note>
+    </measure>
+    <measure number="3">
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>3</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>söng</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>sálm</text></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>til</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>til</text></lyric>
+      </note>
+      <note>
+        <pitch><step>G</step><octave>3</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>dýrð</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>þakk</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>end</syllabic><text>ar</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>ar</text></lyric>
+      </note>
+    </measure>
+    <measure number="4">
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>Drottn</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>Drottn</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>3</octave></pitch>
+        <duration>2</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>end</syllabic><text>i.</text><extend/></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>i.</text><extend/></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>A</step><octave>2</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>Hver</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>Vort</text></lyric>
+      </note>
+    </measure>
+    <measure number="5">
+      <note>
+        <pitch><step>C</step><alter>1</alter><octave>3</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <accidental>sharp</accidental>
+        <lyric number="1"><syllabic>begin</syllabic><text>morg</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>ljóð</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><alter>1</alter><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>sharp</accidental>
+        <lyric number="1"><syllabic>end</syllabic><text>unn</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>skal</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>3</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>mikl</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>ber</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>end</syllabic><text>ar</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>a</text></lyric>
+      </note>
+    </measure>
+    <measure number="6">
+      <note>
+        <pitch><step>G</step><octave>3</octave></pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <lyric number="1"><syllabic>single</syllabic><text>hann</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>boð</text></lyric>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>og</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>um</text></lyric>
+      </note>
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+      </note>
+    </measure>
+    <measure number="7">
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>mátt</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>bless</text></lyric>
+      </note>
+      <note>
+        <pitch><step>G</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>hans</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>un</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>3</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>elsk</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>hans</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>middle</syllabic><text>u</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>og</text></lyric>
+      </note>
+    </measure>
+    <measure number="8">
+      <note>
+        <pitch><step>E</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>middle</syllabic><text>verk</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>elsk</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>3</octave></pitch>
+        <duration>2</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>end</syllabic><text>a.</text><extend/></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>u.</text><extend/></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>A</step><octave>2</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>Hann</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>Nú</text></lyric>
+      </note>
+    </measure>
+    <measure number="9">
+      <note>
+        <pitch><step>D</step><octave>3</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>skap</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>fagn</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>end</syllabic><text>ar</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>i</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>3</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ský</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>fjöll</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>og</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>og</text></lyric>
+      </note>
+    </measure>
+    <measure number="10">
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>3</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>single</syllabic><text>haf</text><extend/></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>gil</text><extend/></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>og</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>því</text></lyric>
+      </note>
+    </measure>
+    <measure number="11">
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>3</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>skreyt</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>fað</text></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>end</syllabic><text>ir</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>ir</text></lyric>
+      </note>
+      <note>
+        <pitch><step>G</step><octave>3</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>sól</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>vor</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>og</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>sem</text></lyric>
+      </note>
+    </measure>
+    <measure number="12">
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>stjörn</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>skap</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>3</octave></pitch>
+        <duration>2</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>end</syllabic><text>ur</text><extend/></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>ar,</text><extend/></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>A</step><octave>2</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>og</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>hann</text></lyric>
+      </note>
+    </measure>
+    <measure number="13">
+      <note>
+        <pitch><step>C</step><alter>1</alter><octave>3</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <accidental>sharp</accidental>
+        <lyric number="1"><syllabic>begin</syllabic><text>all</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>býr</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><alter>1</alter><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>sharp</accidental>
+        <lyric number="1"><syllabic>end</syllabic><text>ur</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>með</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>3</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>heims</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>oss</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>end</syllabic><text>ins</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>á</text></lyric>
+      </note>
+    </measure>
+    <measure number="14">
+      <note>
+        <pitch><step>G</step><octave>3</octave></pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <lyric number="1"><syllabic>single</syllabic><text>her</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>jörð</text></lyric>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>með</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>og</text></lyric>
+      </note>
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+      </note>
+    </measure>
+    <measure number="15">
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>hon</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>breyt</text></lyric>
+      </note>
+      <note>
+        <pitch><step>G</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>end</syllabic><text>um</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>ir</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>3</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ann</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>tapi'</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>sér</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>í</text></lyric>
+      </note>
+    </measure>
+    <measure number="16">
+      <note>
+        <pitch><step>E</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>hvíld</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>sig</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>3</octave></pitch>
+        <duration>2</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>end</syllabic><text>ar.</text><extend/></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>ur.</text><extend/></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+    </measure>
+    <measure number="17">
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>3</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>begin</syllabic><text>Hal</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>Hal</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>middle</syllabic><text>le</text></lyric>
+        <lyric number="2"><syllabic>middle</syllabic><text>le</text></lyric>
+      </note>
+    </measure>
+    <measure number="18">
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>middle</syllabic><text>lú</text></lyric>
+        <lyric number="2"><syllabic>middle</syllabic><text>lú</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>end</syllabic><text>ja!</text><extend/></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>ja!</text><extend/></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+    </measure>
+    <measure number="19">
+      <note>
+        <pitch><step>D</step><octave>4</octave></pitch>
+        <duration>3</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>begin</syllabic><text>Hal</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>Hal</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>middle</syllabic><text>le</text></lyric>
+        <lyric number="2"><syllabic>middle</syllabic><text>le</text></lyric>
+      </note>
+    </measure>
+    <measure number="20">
+      <note>
+        <pitch><step>C</step><alter>1</alter><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>sharp</accidental>
+        <lyric number="1"><syllabic>middle</syllabic><text>lú</text></lyric>
+        <lyric number="2"><syllabic>middle</syllabic><text>lú</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><alter>1</alter><octave>4</octave></pitch>
+        <duration>2</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <accidental>sharp</accidental>
+        <notations><tied type="start"/></notations>
+        <lyric number="1"><syllabic>end</syllabic><text>ja!</text><extend/></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>ja!</text><extend/></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><alter>1</alter><octave>4</octave></pitch>
+        <duration>1</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>sharp</accidental>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>C</step><alter>1</alter><octave>4</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>sharp</accidental>
+        <lyric number="1"><syllabic>single</syllabic><text>Syng</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>Syng</text></lyric>
+      </note>
+    </measure>
+    <measure number="21">
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>3</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>hátt</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>hátt</text></lyric>
+      </note>
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>og</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>og</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>4</octave></pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>heiðr</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>heiðr</text></lyric>
+      </note>
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>end</syllabic><text>a</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>a</text></lyric>
+      </note>
+    </measure>
+    <measure number="22">
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <lyric number="1"><syllabic>single</syllabic><text>Guð.</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>Guð.</text></lyric>
+      </note>
+      <note><rest/><duration>1</duration><voice>1</voice><type>eighth</type></note>
+      <note>
+        <pitch><step>F</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>begin</syllabic><text>Hal</text></lyric>
+        <lyric number="2"><syllabic>begin</syllabic><text>Hal</text></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>middle</syllabic><text>le</text></lyric>
+        <lyric number="2"><syllabic>middle</syllabic><text>le</text></lyric>
+      </note>
+    </measure>
+    <measure number="23">
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <lyric number="1"><syllabic>middle</syllabic><text>lú</text></lyric>
+        <lyric number="2"><syllabic>middle</syllabic><text>lú</text></lyric>
+      </note>
+      <note>
+        <pitch><step>G</step><octave>3</octave></pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+      </note>
+    </measure>
+    <measure number="24" implicit="yes">
+      <note>
+        <pitch><step>F</step><octave>3</octave></pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <lyric number="1"><syllabic>end</syllabic><text>ja.</text></lyric>
+        <lyric number="2"><syllabic>end</syllabic><text>ja.</text></lyric>
+      </note>
+      <note><rest/><duration>2</duration><voice>1</voice><type>quarter</type></note>
+      <barline location="right"><bar-style>light-heavy</bar-style><repeat direction="backward" times="2"/></barline>
+    </measure>
+  </part>
+</score-partwise>
