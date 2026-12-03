@@ -5,10 +5,12 @@
 </work-title>
   </work>
   <identification>
-    <creator type="composer">T John H. Newman 1833 – Matthías Jochumsson – Vb. 1912
-L Charles H. Purday 1860 – BÞ 1912
-R Hymns ancient &amp; modern 1889</creator>
-    <rights>Copyright © </rights>
+    <creator type="composer">Charles H. Purday</creator>
+    <creator type="lyricist">Matthías Jochumsson</creator>
+    <rights>Texti: John H. Newman 1833 – Matthías Jochumsson – Vb. 1912</rights>
+    <rights>Lag: Charles H. Purday 1860 – BÞ 1912</rights>
+    <rights>Raddsetning: Hymns Ancient &amp; Modern 1889</rights>
+    <rights>Sálmabók nr. 673</rights>
     <encoding>
       <encoding-date>2026-10-23</encoding-date>
       <encoder>Gudny Einarsdottir</encoder>

@@ -4,10 +4,11 @@
     <work-title>Heims um ból</work-title>
   </work>
   <identification>
-    <creator type="composer">T Sveinbjörn Egilsson 1849 – Vb. 1861
-L Franz X. Gruber 1818 – Sb. 1871
-R Sálmasöngsbók til kirkju- og heimasöngs 1936</creator>
-    <rights>Copyright © </rights>
+    <creator type="composer">Franz X. Gruber</creator>
+    <creator type="lyricist">Sveinbjörn Egilsson</creator>
+    <rights>Texti: Sveinbjörn Egilsson 1849 – Vb. 1861</rights>
+    <rights>Lag: Franz X. Gruber 1818 – Sb. 1871</rights>
+    <rights>Sálmabók nr. 35</rights>
     <encoding>
       <encoding-date>2026-11-09</encoding-date>
       <encoder>Gudny Einarsdottir</encoder>
@@ -998,6 +999,7 @@ R Sálmasöngsbók til kirkju- og heimasöngs 1936</credit-words>
       </note>
     </measure>
     <measure number="8" width="245">
+      <print new-system="yes"/>
       <attributes />
       <harmony color="#000000" default-y="20">
         <root>
@@ -2435,6 +2437,7 @@ R Sálmasöngsbók til kirkju- og heimasöngs 1936</credit-words>
       </note>
     </measure>
     <measure number="8" width="245">
+      <print new-system="yes"/>
       <attributes />
       <harmony color="#000000" default-y="20">
         <root>
@@ -3888,6 +3891,7 @@ R Sálmasöngsbók til kirkju- og heimasöngs 1936</credit-words>
       </note>
     </measure>
     <measure number="8" width="245">
+      <print new-system="yes"/>
       <attributes />
       <harmony color="#000000" default-y="20">
         <root>
@@ -5337,6 +5341,7 @@ R Sálmasöngsbók til kirkju- og heimasöngs 1936</credit-words>
       </note>
     </measure>
     <measure number="8" width="245">
+      <print new-system="yes"/>
       <attributes />
       <harmony color="#000000" default-y="20">
         <root>

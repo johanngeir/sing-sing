@@ -4,11 +4,11 @@
     <work-title>Ljóss barn</work-title>
   </work>
   <identification>
-    <creator type="composer">T Shirley E. Murray 1994 – Kristján Valur Ingólfsson 2007 – Vb. 2013  
-L Carlton R. Young 1994 – Vb. 2013
-R Carlton R. Young, aðlögun GE</creator>
-    <creator type="lyricist">Sigurbjörn Einarsson</creator>
-    <rights>Copyright © </rights>
+    <creator type="composer">Carlton R. Young</creator>
+    <creator type="lyricist">Kristján Valur Ingólfsson</creator>
+    <rights>Texti: Shirley E. Murray 1994 – Kristján Valur Ingólfsson 2007 – Vb. 2013</rights>
+    <rights>Lag: Carlton R. Young 1994 – Vb. 2013</rights>
+    <rights>Sálmabók nr. 66</rights>
     <encoding>
       <encoding-date>2026-10-24</encoding-date>
       <encoder>Gudny Einarsdottir</encoder>
@@ -644,7 +644,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="13" width="392">
-      <print new-page="yes">
+      <print new-system="yes" new-page="yes">
         <system-layout>
           <system-margins>
             <left-margin>-2</left-margin>
@@ -1139,7 +1139,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="23" width="217">
-      <print new-page="yes">
+      <print new-system="yes" new-page="yes">
         <system-layout>
           <system-margins>
             <left-margin>67</left-margin>
@@ -1466,6 +1466,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="36" width="147">
+      <print new-system="yes"/>
       <note default-x="15">
         <rest />
         <duration>768</duration>
@@ -1733,6 +1734,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="42" width="151">
+      <print new-system="yes"/>
       <note default-x="15">
         <rest />
         <duration>768</duration>
@@ -1835,7 +1837,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="51" width="192">
-      <print new-page="yes">
+      <print new-system="yes" new-page="yes">
         <system-layout>
           <system-margins>
             <left-margin>67</left-margin>
@@ -1897,6 +1899,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="56" width="173">
+      <print new-system="yes"/>
       <note default-x="15">
         <rest />
         <duration>768</duration>
@@ -1992,6 +1995,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="64" width="161">
+      <print new-system="yes"/>
       <note default-x="15">
         <rest />
         <duration>768</duration>
@@ -2299,6 +2303,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="77" width="174">
+      <print new-system="yes"/>
       <note color="#000000" default-x="15" default-y="-20">
         <pitch>
           <step>C</step>
@@ -3133,7 +3138,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="89" width="321">
-      <print new-page="yes">
+      <print new-system="yes" new-page="yes">
         <system-layout>
           <system-margins>
             <left-margin>67</left-margin>
@@ -4035,7 +4040,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="13" width="392">
-      <print new-page="yes">
+      <print new-system="yes" new-page="yes">
         <system-layout>
           <system-margins>
             <left-margin>-2</left-margin>
@@ -4510,7 +4515,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="23" width="217">
-      <print new-page="yes">
+      <print new-system="yes" new-page="yes">
         <system-layout>
           <system-margins>
             <left-margin>67</left-margin>
@@ -4928,6 +4933,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="36" width="147">
+      <print new-system="yes"/>
       <note color="#000000" default-x="15" default-y="17">
         <pitch>
           <step>D</step>
@@ -5238,6 +5244,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="42" width="151">
+      <print new-system="yes"/>
       <note color="#000000" default-x="15">
         <pitch>
           <step>F</step>
@@ -5580,7 +5587,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="51" width="192">
-      <print new-page="yes">
+      <print new-system="yes" new-page="yes">
         <system-layout>
           <system-margins>
             <left-margin>67</left-margin>
@@ -5839,6 +5846,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="56" width="173">
+      <print new-system="yes"/>
       <note color="#000000" default-x="15" default-y="10">
         <pitch>
           <step>B</step>
@@ -6157,6 +6165,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="64" width="161">
+      <print new-system="yes"/>
       <note color="#000000" default-x="15" default-y="2">
         <pitch>
           <step>G</step>
@@ -6671,6 +6680,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="77" width="174">
+      <print new-system="yes"/>
       <note default-x="15">
         <rest />
         <duration>768</duration>
@@ -7089,7 +7099,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="89" width="321">
-      <print new-page="yes">
+      <print new-system="yes" new-page="yes">
         <system-layout>
           <system-margins>
             <left-margin>67</left-margin>
@@ -7790,7 +7800,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="13" width="392">
-      <print new-page="yes">
+      <print new-system="yes" new-page="yes">
         <system-layout>
           <system-margins>
             <left-margin>-2</left-margin>
@@ -8265,7 +8275,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="23" width="217">
-      <print new-page="yes">
+      <print new-system="yes" new-page="yes">
         <system-layout>
           <system-margins>
             <left-margin>67</left-margin>
@@ -8683,6 +8693,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="36" width="147">
+      <print new-system="yes"/>
       <note color="#000000" default-x="15" default-y="17">
         <pitch>
           <step>D</step>
@@ -8993,6 +9004,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="42" width="151">
+      <print new-system="yes"/>
       <note color="#000000" default-x="15">
         <pitch>
           <step>F</step>
@@ -9335,7 +9347,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="51" width="192">
-      <print new-page="yes">
+      <print new-system="yes" new-page="yes">
         <system-layout>
           <system-margins>
             <left-margin>67</left-margin>
@@ -9594,6 +9606,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="56" width="173">
+      <print new-system="yes"/>
       <note color="#000000" default-x="15" default-y="10">
         <pitch>
           <step>B</step>
@@ -9912,6 +9925,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="64" width="161">
+      <print new-system="yes"/>
       <note color="#000000" default-x="15" default-y="2">
         <pitch>
           <step>G</step>
@@ -10426,6 +10440,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="77" width="174">
+      <print new-system="yes"/>
       <note default-x="15">
         <rest />
         <duration>768</duration>
@@ -10822,7 +10837,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="89" width="321">
-      <print new-page="yes">
+      <print new-system="yes" new-page="yes">
         <system-layout>
           <system-margins>
             <left-margin>67</left-margin>
@@ -11512,7 +11527,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="13" width="392">
-      <print new-page="yes">
+      <print new-system="yes" new-page="yes">
         <system-layout>
           <system-margins>
             <left-margin>-2</left-margin>
@@ -11987,7 +12002,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="23" width="217">
-      <print new-page="yes">
+      <print new-system="yes" new-page="yes">
         <system-layout>
           <system-margins>
             <left-margin>67</left-margin>
@@ -12399,6 +12414,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="36" width="147">
+      <print new-system="yes"/>
       <note color="#000000" default-x="15" default-y="-49">
         <pitch>
           <step>D</step>
@@ -12709,6 +12725,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="42" width="151">
+      <print new-system="yes"/>
       <note color="#000000" default-x="15" default-y="-62">
         <pitch>
           <step>F</step>
@@ -13052,7 +13069,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="51" width="192">
-      <print new-page="yes">
+      <print new-system="yes" new-page="yes">
         <system-layout>
           <system-margins>
             <left-margin>67</left-margin>
@@ -13317,6 +13334,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="56" width="173">
+      <print new-system="yes"/>
       <note color="#000000" default-x="15" default-y="-82">
         <pitch>
           <step>B</step>
@@ -13683,6 +13701,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="64" width="161">
+      <print new-system="yes"/>
       <note color="#000000" default-x="15" default-y="-72">
         <pitch>
           <step>D</step>
@@ -14202,6 +14221,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="77" width="174">
+      <print new-system="yes"/>
       <note>
         <rest />
         <duration>768</duration>
@@ -14592,7 +14612,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="89" width="321">
-      <print new-page="yes">
+      <print new-system="yes" new-page="yes">
         <system-layout>
           <system-margins>
             <left-margin>67</left-margin>
@@ -15294,7 +15314,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="13" width="392">
-      <print new-page="yes">
+      <print new-system="yes" new-page="yes">
         <system-layout>
           <system-margins>
             <left-margin>-2</left-margin>
@@ -15769,7 +15789,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="23" width="217">
-      <print new-page="yes">
+      <print new-system="yes" new-page="yes">
         <system-layout>
           <system-margins>
             <left-margin>67</left-margin>
@@ -16187,6 +16207,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="36" width="147">
+      <print new-system="yes"/>
       <note color="#000000" default-x="15" default-y="42">
         <pitch>
           <step>D</step>
@@ -16497,6 +16518,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="42" width="151">
+      <print new-system="yes"/>
       <note color="#000000" default-x="15" default-y="20">
         <pitch>
           <step>F</step>
@@ -16838,7 +16860,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="51" width="192">
-      <print new-page="yes">
+      <print new-system="yes" new-page="yes">
         <system-layout>
           <system-margins>
             <left-margin>67</left-margin>
@@ -17095,6 +17117,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="56" width="173">
+      <print new-system="yes"/>
       <note color="#000000" default-x="15" default-y="32">
         <pitch>
           <step>G</step>
@@ -17425,6 +17448,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="64" width="161">
+      <print new-system="yes"/>
       <note color="#000000" default-x="15" default-y="32">
         <pitch>
           <step>B</step>
@@ -17913,6 +17937,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="77" width="174">
+      <print new-system="yes"/>
       <note default-x="15">
         <rest />
         <duration>768</duration>
@@ -18309,7 +18334,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="89" width="321">
-      <print new-page="yes">
+      <print new-system="yes" new-page="yes">
         <system-layout>
           <system-margins>
             <left-margin>67</left-margin>
@@ -18999,7 +19024,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="13" width="392">
-      <print new-page="yes">
+      <print new-system="yes" new-page="yes">
         <system-layout>
           <system-margins>
             <left-margin>-2</left-margin>
@@ -19474,7 +19499,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="23" width="217">
-      <print new-page="yes">
+      <print new-system="yes" new-page="yes">
         <system-layout>
           <system-margins>
             <left-margin>67</left-margin>
@@ -19886,6 +19911,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="36" width="147">
+      <print new-system="yes"/>
       <note color="#000000" default-x="15" default-y="-19">
         <pitch>
           <step>D</step>
@@ -20196,6 +20222,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="42" width="151">
+      <print new-system="yes"/>
       <note color="#000000" default-x="15" default-y="-45">
         <pitch>
           <step>F</step>
@@ -20537,7 +20564,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="51" width="192">
-      <print new-page="yes">
+      <print new-system="yes" new-page="yes">
         <system-layout>
           <system-margins>
             <left-margin>67</left-margin>
@@ -20779,6 +20806,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="56" width="173">
+      <print new-system="yes"/>
       <note color="#000000" default-x="15" default-y="-34">
         <pitch>
           <step>G</step>
@@ -21094,6 +21122,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="64" width="161">
+      <print new-system="yes"/>
       <note color="#000000" default-x="15" default-y="-44">
         <pitch>
           <step>E</step>
@@ -21577,6 +21606,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="77" width="174">
+      <print new-system="yes"/>
       <note>
         <rest />
         <duration>768</duration>
@@ -21967,7 +21997,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="89" width="321">
-      <print new-page="yes">
+      <print new-system="yes" new-page="yes">
         <system-layout>
           <system-margins>
             <left-margin>67</left-margin>
@@ -23571,7 +23601,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="13" width="392">
-      <print new-page="yes">
+      <print new-system="yes" new-page="yes">
         <system-layout>
           <system-margins>
             <left-margin>-2</left-margin>
@@ -25156,7 +25186,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="23" width="217">
-      <print new-page="yes">
+      <print new-system="yes" new-page="yes">
         <system-layout>
           <system-margins>
             <left-margin>67</left-margin>
@@ -26715,6 +26745,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="36" width="147">
+      <print new-system="yes"/>
       <attributes />
       <harmony color="#000000" default-y="24">
         <root>
@@ -27712,6 +27743,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="42" width="151">
+      <print new-system="yes"/>
       <attributes />
       <harmony color="#000000" default-y="19">
         <root>
@@ -28739,7 +28771,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="51" width="192">
-      <print new-page="yes">
+      <print new-system="yes" new-page="yes">
         <system-layout>
           <system-margins>
             <left-margin>67</left-margin>
@@ -29606,6 +29638,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="56" width="173">
+      <print new-system="yes"/>
       <attributes />
       <harmony color="#000000" default-y="24">
         <root>
@@ -30714,6 +30747,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="64" width="161">
+      <print new-system="yes"/>
       <attributes />
       <harmony color="#000000" default-y="18">
         <root>
@@ -32793,6 +32827,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="77" width="174">
+      <print new-system="yes"/>
       <attributes />
       <note color="#000000" default-x="15" default-y="37">
         <pitch>
@@ -34431,7 +34466,7 @@ R Carlton R. Young, aðlögun GE</credit-words>
       </note>
     </measure>
     <measure number="89" width="321">
-      <print new-page="yes">
+      <print new-system="yes" new-page="yes">
         <system-layout>
           <system-margins>
             <left-margin>67</left-margin>

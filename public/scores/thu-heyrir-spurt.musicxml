@@ -5,10 +5,12 @@
 </work-title>
   </work>
   <identification>
-    <creator type="composer">T Sigurbjörn Einarsson 1977 – Sb. 1997
-L Siguróli Geirsson 1977 – Sb. 1997
-R Gunnar Gunnarsson</creator>
-    <rights>Copyright © </rights>
+    <creator type="composer">Siguróli Geirsson</creator>
+    <creator type="lyricist">Sigurbjörn Einarsson</creator>
+    <creator type="arranger">Gunnar Gunnarsson</creator>
+    <rights>Texti: Sigurbjörn Einarsson 1977 – Sb. 1997</rights>
+    <rights>Lag: Siguróli Geirsson 1977 – Sb. 1997</rights>
+    <rights>Sálmabók nr. 588</rights>
     <encoding>
       <encoding-date>2026-10-23</encoding-date>
       <encoder>Gudny Einarsdottir</encoder>
@@ -415,6 +417,7 @@ R Gunnar Gunnarsson</credit-words>
       </note>
     </measure>
     <measure number="6" width="157">
+      <print new-system="yes"/>
       <note color="#000000" default-x="15" default-y="17">
         <pitch>
           <step>C</step>
@@ -2039,6 +2042,7 @@ R Gunnar Gunnarsson</credit-words>
       </note>
     </measure>
     <measure number="6" width="157">
+      <print new-system="yes"/>
       <note color="#000000" default-x="15" default-y="17">
         <pitch>
           <step>C</step>
@@ -3673,6 +3677,7 @@ R Gunnar Gunnarsson</credit-words>
       </note>
     </measure>
     <measure number="6" width="157">
+      <print new-system="yes"/>
       <note color="#000000" default-x="15" default-y="-50">
         <pitch>
           <step>C</step>
@@ -5270,6 +5275,7 @@ R Gunnar Gunnarsson</credit-words>
       </note>
     </measure>
     <measure number="6" width="157">
+      <print new-system="yes"/>
       <note color="#000000" default-x="15" default-y="37">
         <pitch>
           <step>C</step>
@@ -6846,6 +6852,7 @@ R Gunnar Gunnarsson</credit-words>
       </note>
     </measure>
     <measure number="6" width="157">
+      <print new-system="yes"/>
       <note color="#000000" default-x="15" default-y="-25">
         <pitch>
           <step>C</step>

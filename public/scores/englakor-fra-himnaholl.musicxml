@@ -4,10 +4,11 @@
     <work-title>Englakór frá himnahöll</work-title>
   </work>
   <identification>
-    <creator type="composer">T Franskur jólasálmur frá 18. öld – James Chadwick 1860 – Jakob Jónsson, 1961 – Sb. 1972 
-L Franskt jólalag frá 18. öld – Vb. 1976
-R Sálmasöngbók, viðbætir 1976</creator>
-    <rights>Copyright © </rights>
+    <creator type="composer">Franskt jólalag</creator>
+    <creator type="lyricist">Jakob Jónsson</creator>
+    <rights>Texti: Franskur jólasálmur frá 18. öld – James Chadwick 1860 – Jakob Jónsson 1961 – Sb. 1972</rights>
+    <rights>Lag: Franskt jólalag frá 18. öld – Vb. 1976</rights>
+    <rights>Sálmabók nr. 41</rights>
     <encoding>
       <encoding-date>2026-11-09</encoding-date>
       <encoder>Gudny Einarsdottir</encoder>

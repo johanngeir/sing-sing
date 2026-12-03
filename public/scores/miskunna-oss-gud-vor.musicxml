@@ -3,9 +3,11 @@
 <score-partwise version="3.1">
   <work><work-title>Miskunna oss, Guð vor</work-title></work>
   <identification>
-    <creator type="lyricist">T Matt. 9.27</creator>
-    <creator type="composer">L John L. Bell, 1998 – Vb. 2013</creator>
-    <creator type="arranger">R John L. Bell</creator>
+    <creator type="composer">John L. Bell</creator>
+    <creator type="arranger">John L. Bell</creator>
+    <rights>Texti: Matt. 9.27</rights>
+    <rights>Lag: John L. Bell 1998 – Vb. 2013</rights>
+    <rights>Sálmabók nr. 260</rights>
     <encoding><software>hand transcription from the Sálmabók PDF</software></encoding>
   </identification>
   <part-list>
@@ -77,6 +79,7 @@
       <note><rest measure="yes"/><duration>8</duration><voice>1</voice><type>whole</type></note>
     </measure>
     <measure number="6">
+      <print new-system="yes"/>
       <note><rest measure="yes"/><duration>8</duration><voice>1</voice><type>whole</type></note>
     </measure>
     <measure number="7">
@@ -163,6 +166,7 @@
       </note>
     </measure>
     <measure number="12">
+      <print new-system="yes"/>
       <note>
         <pitch><step>F</step><octave>4</octave></pitch>
         <duration>4</duration>
@@ -250,6 +254,7 @@
       <note><rest measure="yes"/><duration>8</duration><voice>1</voice><type>whole</type></note>
     </measure>
     <measure number="6">
+      <print new-system="yes"/>
       <note><rest measure="yes"/><duration>8</duration><voice>1</voice><type>whole</type></note>
     </measure>
     <measure number="7">
@@ -336,6 +341,7 @@
       </note>
     </measure>
     <measure number="12">
+      <print new-system="yes"/>
       <note>
         <pitch><step>F</step><octave>4</octave></pitch>
         <duration>4</duration>
@@ -423,6 +429,7 @@
       <note><rest measure="yes"/><duration>8</duration><voice>1</voice><type>whole</type></note>
     </measure>
     <measure number="6">
+      <print new-system="yes"/>
       <note><rest measure="yes"/><duration>8</duration><voice>1</voice><type>whole</type></note>
     </measure>
     <measure number="7">
@@ -509,6 +516,7 @@
       </note>
     </measure>
     <measure number="12">
+      <print new-system="yes"/>
       <note>
         <pitch><step>F</step><octave>3</octave></pitch>
         <duration>4</duration>
@@ -596,6 +604,7 @@
       <note><rest measure="yes"/><duration>8</duration><voice>1</voice><type>whole</type></note>
     </measure>
     <measure number="6">
+      <print new-system="yes"/>
       <note><rest measure="yes"/><duration>8</duration><voice>1</voice><type>whole</type></note>
     </measure>
     <measure number="7">
@@ -682,6 +691,7 @@
       </note>
     </measure>
     <measure number="12">
+      <print new-system="yes"/>
       <note>
         <pitch><step>F</step><octave>3</octave></pitch>
         <duration>4</duration>
@@ -796,6 +806,7 @@
       </note>
     </measure>
     <measure number="6">
+      <print new-system="yes"/>
       <note>
         <pitch><step>A</step><octave>4</octave></pitch>
         <duration>4</duration>
@@ -874,6 +885,7 @@
       </note>
     </measure>
     <measure number="12">
+      <print new-system="yes"/>
       <note><rest measure="yes"/><duration>8</duration><voice>1</voice><type>whole</type></note>
     </measure>
     <measure number="13">

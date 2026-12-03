@@ -4,10 +4,11 @@
     <work-title>Í Betlehem er barn oss fætt</work-title>
   </work>
   <identification>
-    <creator type="composer">T Latn. sálmur frá 14. öld – Sb. 1589 – Valdimar Briem – Sb. 1886
-L Þýskt lag um 1600 – Andreas P. Berggreen 1849 – PG 1878
-R Sálmasöngsbók til kirkju- og heimasöngs 1936</creator>
-    <rights>Copyright © </rights>
+    <creator type="composer">Þýskt lag</creator>
+    <creator type="lyricist">Valdimar Briem</creator>
+    <rights>Texti: Latn. sálmur frá 14. öld – Sb. 1589 – Valdimar Briem – Sb. 1886</rights>
+    <rights>Lag: Þýskt lag um 1600 – Andreas P. Berggreen 1849 – PG 1878</rights>
+    <rights>Sálmabók nr. 31</rights>
     <encoding>
       <encoding-date>2026-11-09</encoding-date>
       <encoder>Gudny Einarsdottir</encoder>
@@ -869,6 +870,7 @@ R Sálmasöngsbók til kirkju- og heimasöngs 1936</credit-words>
       </note>
     </measure>
     <measure number="6" width="215">
+      <print new-system="yes"/>
       <attributes />
       <harmony color="#000000" default-y="26">
         <root>
@@ -2505,6 +2507,7 @@ R Sálmasöngsbók til kirkju- og heimasöngs 1936</credit-words>
       </note>
     </measure>
     <measure number="6" width="215">
+      <print new-system="yes"/>
       <attributes />
       <harmony color="#000000" default-y="26">
         <root>
@@ -4113,6 +4116,7 @@ R Sálmasöngsbók til kirkju- og heimasöngs 1936</credit-words>
       </note>
     </measure>
     <measure number="6" width="215">
+      <print new-system="yes"/>
       <attributes />
       <harmony color="#000000" default-y="26">
         <root>
@@ -5703,6 +5707,7 @@ R Sálmasöngsbók til kirkju- og heimasöngs 1936</credit-words>
       </note>
     </measure>
     <measure number="6" width="215">
+      <print new-system="yes"/>
       <attributes />
       <harmony color="#000000" default-y="26">
         <root>

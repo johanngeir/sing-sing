@@ -3,9 +3,12 @@
 <score-partwise version="3.1">
   <work><work-title>Kom, lát oss syngja söng</work-title></work>
   <identification>
-    <creator type="lyricist">T Carlos Rosas, 1976 – Kristján Valur Ingólfsson 2006 – Vb. 2013</creator>
-    <creator type="composer">L Carlos Rosas, 1976 – Vb. 2013</creator>
-    <creator type="arranger">H Carlos Rosas</creator>
+    <creator type="composer">Carlos Rosas</creator>
+    <creator type="lyricist">Kristján Valur Ingólfsson</creator>
+    <creator type="arranger">Carlos Rosas</creator>
+    <rights>Texti: Carlos Rosas 1976 – Kristján Valur Ingólfsson 2006 – Vb. 2013</rights>
+    <rights>Lag: Carlos Rosas 1976 – Vb. 2013</rights>
+    <rights>Sálmabók nr. 278</rights>
     <encoding><software>hand transcription from the Sálmabók PDF</software></encoding>
   </identification>
   <part-list>
@@ -128,6 +131,7 @@
       </note>
     </measure>
     <measure number="4">
+      <print new-system="yes"/>
       <note>
         <pitch><step>A</step><octave>4</octave></pitch>
         <duration>1</duration>
@@ -298,6 +302,7 @@
       </note>
     </measure>
     <measure number="9">
+      <print new-system="yes"/>
       <note>
         <pitch><step>D</step><octave>4</octave></pitch>
         <duration>2</duration>
@@ -469,6 +474,7 @@
       </note>
     </measure>
     <measure number="14">
+      <print new-system="yes"/>
       <note>
         <pitch><step>G</step><octave>4</octave></pitch>
         <duration>3</duration>
@@ -647,6 +653,7 @@
       </note>
     </measure>
     <measure number="20">
+      <print new-system="yes"/>
       <note>
         <pitch><step>A</step><octave>4</octave></pitch>
         <duration>1</duration>
@@ -891,6 +898,7 @@
       </note>
     </measure>
     <measure number="4">
+      <print new-system="yes"/>
       <note>
         <pitch><step>A</step><octave>4</octave></pitch>
         <duration>1</duration>
@@ -1061,6 +1069,7 @@
       </note>
     </measure>
     <measure number="9">
+      <print new-system="yes"/>
       <note>
         <pitch><step>D</step><octave>4</octave></pitch>
         <duration>2</duration>
@@ -1232,6 +1241,7 @@
       </note>
     </measure>
     <measure number="14">
+      <print new-system="yes"/>
       <note>
         <pitch><step>G</step><octave>4</octave></pitch>
         <duration>3</duration>
@@ -1410,6 +1420,7 @@
       </note>
     </measure>
     <measure number="20">
+      <print new-system="yes"/>
       <note>
         <pitch><step>A</step><octave>4</octave></pitch>
         <duration>1</duration>
@@ -1654,6 +1665,7 @@
       </note>
     </measure>
     <measure number="4">
+      <print new-system="yes"/>
       <note>
         <pitch><step>A</step><octave>3</octave></pitch>
         <duration>1</duration>
@@ -1824,6 +1836,7 @@
       </note>
     </measure>
     <measure number="9">
+      <print new-system="yes"/>
       <note>
         <pitch><step>D</step><octave>3</octave></pitch>
         <duration>2</duration>
@@ -1995,6 +2008,7 @@
       </note>
     </measure>
     <measure number="14">
+      <print new-system="yes"/>
       <note>
         <pitch><step>G</step><octave>3</octave></pitch>
         <duration>3</duration>
@@ -2173,6 +2187,7 @@
       </note>
     </measure>
     <measure number="20">
+      <print new-system="yes"/>
       <note>
         <pitch><step>C</step><alter>1</alter><octave>4</octave></pitch>
         <duration>1</duration>
@@ -2420,6 +2435,7 @@
       </note>
     </measure>
     <measure number="4">
+      <print new-system="yes"/>
       <note>
         <pitch><step>A</step><octave>3</octave></pitch>
         <duration>1</duration>
@@ -2590,6 +2606,7 @@
       </note>
     </measure>
     <measure number="9">
+      <print new-system="yes"/>
       <note>
         <pitch><step>D</step><octave>3</octave></pitch>
         <duration>2</duration>
@@ -2761,6 +2778,7 @@
       </note>
     </measure>
     <measure number="14">
+      <print new-system="yes"/>
       <note>
         <pitch><step>G</step><octave>3</octave></pitch>
         <duration>3</duration>
@@ -2939,6 +2957,7 @@
       </note>
     </measure>
     <measure number="20">
+      <print new-system="yes"/>
       <note>
         <pitch><step>C</step><alter>1</alter><octave>4</octave></pitch>
         <duration>1</duration>

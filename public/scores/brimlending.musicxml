@@ -2,9 +2,8 @@
 <score-partwise version="4.0.3">
   <movement-title>Brimlending</movement-title>
   <identification>
-    <creator type="lyricist">10</creator>
-    <creator type="lyricist">Davíð Stefánsson 1895—1964</creator>
-    <creator type="composer">Áskell Jónsson 1911-zm:</creator>
+    <creator type="composer">Áskell Jónsson</creator>
+    <creator type="lyricist">Davíð Stefánsson</creator>
     <rights>7. október 2015</rights>
     <encoding>
       <software>Audiveris 5.10.0</software>

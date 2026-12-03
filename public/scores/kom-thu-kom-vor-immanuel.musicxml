@@ -4,9 +4,12 @@
     <work-title>Kom þú, kom vor Immanúel</work-title>
   </work>
   <identification>
-    <creator type="composer">Í frönsku handriti frá 15. öld – Helmore 1856 – Sb. 1972</creator>
-    <creator type="lyricist">Latn. andstef – John M. Neale um 1851 – Sigurbjörn Einarsson 1962 – Sb. 1972</creator>
+    <creator type="composer">Franskt lag</creator>
+    <creator type="lyricist">Sigurbjörn Einarsson</creator>
     <creator type="arranger">Róbert Abraham Ottósson</creator>
+    <rights>Texti: Latn. andstef – John M. Neale um 1851 – Sigurbjörn Einarsson 1962 – Sb. 1972</rights>
+    <rights>Lag: Í frönsku handriti frá 15. öld – Helmore 1856 – Sb. 1972</rights>
+    <rights>Sálmabók nr. 11</rights>
     <source>Ný sálmasöngsbók, nr. 11; Skálholtsútgáfan 2023; kirkjan.is raddsetning</source>
     <encoding>
       <encoding-description>Manually corrected against the PDF after Audiveris extraction. All three verses verified against kirkjan.is. Unmetered notation: hidden phrase-length meters. Unison phrases distributed to all voices in appropriate octaves. Editorial quarter tempo 80; final fermatas retained without prescribing extra duration. Repeat for three verses: endings 1–2 and 3 as printed. Refrain: Ó, fagnið nú!</encoding-description>

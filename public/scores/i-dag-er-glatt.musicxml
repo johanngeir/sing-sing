@@ -4,10 +4,11 @@
     <work-title>Í dag er glatt í döprum hjörtum</work-title>
   </work>
   <identification>
-    <creator type="composer">T Valdimar Briem – Sb. 1886     
-L Wolfgang Amadeus Mozart 1791 – JH 1885
-R Sálmasöngsbók til kirkju- og heimasöngs 1936</creator>
-    <rights>Copyright © </rights>
+    <creator type="composer">Wolfgang Amadeus Mozart</creator>
+    <creator type="lyricist">Valdimar Briem</creator>
+    <rights>Texti: Valdimar Briem – Sb. 1886</rights>
+    <rights>Lag: Wolfgang Amadeus Mozart 1791 – JH 1885</rights>
+    <rights>Sálmabók nr. 46</rights>
     <encoding>
       <encoding-date>2026-11-09</encoding-date>
       <encoder>Gudny Einarsdottir</encoder>
@@ -505,6 +506,7 @@ R Sálmasöngsbók til kirkju- og heimasöngs 1936</credit-words>
       </note>
     </measure>
     <measure number="4" width="304">
+      <print new-system="yes"/>
       <attributes />
       <note color="#000000" default-x="15" default-y="10">
         <pitch>
@@ -1774,6 +1776,7 @@ R Sálmasöngsbók til kirkju- og heimasöngs 1936</credit-words>
       </note>
     </measure>
     <measure number="12" width="305">
+      <print new-system="yes"/>
       <attributes />
       <note color="#000000" default-x="15" default-y="-5">
         <pitch>
@@ -2417,6 +2420,7 @@ R Sálmasöngsbók til kirkju- og heimasöngs 1936</credit-words>
       </note>
     </measure>
     <measure number="16" width="336">
+      <print new-system="yes"/>
       <attributes />
       <note color="#000000" default-x="15">
         <pitch>
@@ -3334,6 +3338,7 @@ R Sálmasöngsbók til kirkju- og heimasöngs 1936</credit-words>
       </note>
     </measure>
     <measure number="4" width="304">
+      <print new-system="yes"/>
       <attributes />
       <note color="#000000" default-x="15">
         <pitch>
@@ -4506,6 +4511,7 @@ R Sálmasöngsbók til kirkju- og heimasöngs 1936</credit-words>
       </note>
     </measure>
     <measure number="12" width="305">
+      <print new-system="yes"/>
       <attributes />
       <note color="#000000" default-x="15" default-y="-77">
         <pitch>
@@ -5125,6 +5131,7 @@ R Sálmasöngsbók til kirkju- og heimasöngs 1936</credit-words>
       </note>
     </measure>
     <measure number="16" width="336">
+      <print new-system="yes"/>
       <attributes />
       <note color="#000000" default-x="15" default-y="-72">
         <pitch>
@@ -6037,6 +6044,7 @@ R Sálmasöngsbók til kirkju- og heimasöngs 1936</credit-words>
       </note>
     </measure>
     <measure number="4" width="304">
+      <print new-system="yes"/>
       <attributes />
       <note color="#000000" default-x="15" default-y="27">
         <pitch>
@@ -7235,6 +7243,7 @@ R Sálmasöngsbók til kirkju- og heimasöngs 1936</credit-words>
       </note>
     </measure>
     <measure number="12" width="305">
+      <print new-system="yes"/>
       <attributes />
       <note color="#000000" default-x="15" default-y="27">
         <pitch>
@@ -7824,6 +7833,7 @@ R Sálmasöngsbók til kirkju- og heimasöngs 1936</credit-words>
       </note>
     </measure>
     <measure number="16" width="336">
+      <print new-system="yes"/>
       <attributes />
       <note color="#000000" default-x="15" default-y="32">
         <pitch>
@@ -8735,6 +8745,7 @@ R Sálmasöngsbók til kirkju- og heimasöngs 1936</credit-words>
       </note>
     </measure>
     <measure number="4" width="304">
+      <print new-system="yes"/>
       <attributes />
       <note color="#000000" default-x="15" default-y="-55">
         <pitch>
@@ -9838,6 +9849,7 @@ R Sálmasöngsbók til kirkju- og heimasöngs 1936</credit-words>
       </note>
     </measure>
     <measure number="12" width="305">
+      <print new-system="yes"/>
       <attributes />
       <note color="#000000" default-x="15" default-y="-62">
         <pitch>
@@ -10427,6 +10439,7 @@ R Sálmasöngsbók til kirkju- og heimasöngs 1936</credit-words>
       </note>
     </measure>
     <measure number="16" width="336">
+      <print new-system="yes"/>
       <attributes />
       <note color="#000000" default-x="15" default-y="-57">
         <pitch>

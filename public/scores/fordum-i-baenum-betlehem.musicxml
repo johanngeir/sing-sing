@@ -4,10 +4,11 @@
     <work-title>Forðum í bænum Betlehem</work-title>
   </work>
   <identification>
-    <creator type="composer">T Jester Hairston 1956 – Haukur Ágústsson 1978 – Vb. 2013
-L Jester Hairston 1956 – Vb. 2013
-R Gunnar Gunnarsson </creator>
-    <rights>Copyright © </rights>
+    <creator type="composer">Jester Hairston</creator>
+    <creator type="lyricist">Haukur Ágústsson</creator>
+    <rights>Texti: Jester Hairston 1956 – Haukur Ágústsson 1978 – Vb. 2013</rights>
+    <rights>Lag: Jester Hairston 1956 – Vb. 2013</rights>
+    <rights>Sálmabók nr. 20</rights>
     <encoding>
       <encoding-date>2026-10-25</encoding-date>
       <encoder>Gudny Einarsdottir</encoder>
@@ -1084,6 +1085,7 @@ R Gunnar Gunnarsson </credit-words>
       </note>
     </measure>
     <measure number="10" width="296">
+      <print new-system="yes"/>
       <direction>
         <direction-type>
           <words default-x="25" default-y="20" justify="center" valign="middle" font-family="Opus Chords Std" font-style="normal" font-size="9.9058" font-weight="normal">D7</words>
@@ -2530,6 +2532,7 @@ R Gunnar Gunnarsson </credit-words>
       </note>
     </measure>
     <measure number="10" width="296">
+      <print new-system="yes"/>
       <direction>
         <direction-type>
           <words default-x="25" default-y="20" justify="center" valign="middle" font-family="Opus Chords Std" font-style="normal" font-size="9.9058" font-weight="normal">D7</words>
@@ -3878,6 +3881,7 @@ R Gunnar Gunnarsson </credit-words>
       </note>
     </measure>
     <measure number="10" width="296">
+      <print new-system="yes"/>
       <note color="#000000" default-x="15" default-y="20">
         <pitch>
           <step>F</step>
@@ -5142,6 +5146,7 @@ R Gunnar Gunnarsson </credit-words>
       </note>
     </measure>
     <measure number="10" width="296">
+      <print new-system="yes"/>
       <note color="#000000" default-x="15" default-y="-55">
         <pitch>
           <step>D</step>
@@ -6813,6 +6818,7 @@ R Gunnar Gunnarsson </credit-words>
       </note>
     </measure>
     <measure number="10" width="296">
+      <print new-system="yes"/>
       <attributes />
       <note color="#000000" default-x="15" default-y="10">
         <pitch>

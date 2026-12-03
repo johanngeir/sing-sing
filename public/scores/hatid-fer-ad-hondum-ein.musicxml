@@ -3,8 +3,11 @@
 <score-partwise version="3.1">
 <work><work-title>Hátíð fer að höndum ein</work-title></work>
 <identification>
-<creator type="lyricist">Íslensk þjóðvísa v. 1 – ÍÞ 1906 – Jóhannes úr Kötlum v. 2–5 fyrir 1970 – Sb. 1997</creator>
-<creator type="composer">Íslenskt þjóðlag – ÍÞ 1906 – Sb. 1997</creator>
+<creator type="composer">Íslenskt þjóðlag</creator>
+<creator type="lyricist">Íslensk þjóðvísa, Jóhannes úr Kötlum</creator>
+<rights>Texti: Íslensk þjóðvísa v. 1 – ÍÞ 1906 – Jóhannes úr Kötlum v. 2–5 fyrir 1970 – Sb. 1997</rights>
+<rights>Lag: Íslenskt þjóðlag – ÍÞ 1906 – Sb. 1997</rights>
+<rights>Sálmabók nr. 28</rights>
 <encoding><software>hand transcription from Sálmabók nr. 28 (kirkjan.is/salmabok)</software></encoding>
 </identification>
 <part-list><score-part id="P1"><part-name>Lag</part-name></score-part></part-list>
@@ -42,6 +45,7 @@
 <note><pitch><step>E</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>quarter</type><dot /><lyric number="1"><syllabic>end</syllabic><text>um.</text></lyric><lyric number="2"><syllabic>end</syllabic><text>um.</text></lyric><lyric number="3"><syllabic>end</syllabic><text>um,</text></lyric><lyric number="4"><syllabic>end</syllabic><text>um,</text></lyric><lyric number="5"><syllabic>end</syllabic><text>um,</text></lyric></note>
 </measure>
 <measure number="5">
+<print new-system="yes"/>
 <harmony><root><root-step>E</root-step></root><kind text="m">minor</kind></harmony>
 <note><pitch><step>G</step><octave>4</octave></pitch><duration>2</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam><lyric number="1"><syllabic>begin</syllabic><text>Lýð</text></lyric><lyric number="2"><syllabic>begin</syllabic><text>Ljóm</text></lyric><lyric number="3"><syllabic>single</syllabic><text>leið</text></lyric><lyric number="4"><syllabic>begin</syllabic><text>log</text></lyric><lyric number="5"><syllabic>begin</syllabic><text>lækn</text></lyric></note>
 <note><pitch><step>G</step><octave>4</octave></pitch><duration>2</duration><voice>1</voice><type>eighth</type><beam number="1">continue</beam><lyric number="1"><syllabic>middle</syllabic><text>ur</text></lyric><lyric number="2"><syllabic>middle</syllabic><text>and</text></lyric><lyric number="3"><syllabic>single</syllabic><text>ei</text></lyric><lyric number="4"><syllabic>end</syllabic><text>a</text></lyric><lyric number="5"><syllabic>end</syllabic><text>ast</text></lyric></note>
@@ -81,6 +85,7 @@
 <note><pitch><step>D</step><octave>4</octave></pitch><duration>2</duration><voice>1</voice><type>eighth</type><lyric number="1"><syllabic>end</syllabic><text>um</text></lyric><lyric number="2"><syllabic>end</syllabic><text>um</text></lyric><lyric number="3"><syllabic>end</syllabic><text>um</text></lyric><lyric number="4"><syllabic>end</syllabic><text>um</text></lyric><lyric number="5"><syllabic>end</syllabic><text>um</text></lyric></note>
 </measure>
 <measure number="10">
+<print new-system="yes"/>
 <harmony><root><root-step>B</root-step></root><kind text="m7">minor-seventh</kind></harmony>
 <note><pitch><step>D</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><notations><slur type="start" number="1" /></notations><lyric number="1"><syllabic>begin</syllabic><text>tíð</text></lyric><lyric number="2"><syllabic>begin</syllabic><text>tíð</text></lyric><lyric number="3"><syllabic>begin</syllabic><text>tíð</text></lyric><lyric number="4"><syllabic>begin</syllabic><text>tíð</text></lyric><lyric number="5"><syllabic>begin</syllabic><text>tíð</text></lyric></note>
 <note><pitch><step>E</step><octave>4</octave></pitch><duration>2</duration><voice>1</voice><type>eighth</type><notations><slur type="stop" number="1" /></notations></note>

@@ -2,7 +2,13 @@
 <!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
 <score-partwise version="4.0">
 <work><work-title>Ljósfaðir</work-title></work>
-<identification><creator type="composer">Sigurður Flosason 2009 – Vb. 2013</creator><creator type="lyricist">Aðalsteinn Ásberg Sigurðsson 2009 – Vb. 2013</creator><creator type="arranger">Sigurður Flosason</creator><encoding><software>Hand transcription from the vector PDF of Sálmabók nr. 728</software></encoding></identification>
+<identification>
+    <creator type="composer">Sigurður Flosason</creator>
+    <creator type="lyricist">Aðalsteinn Ásberg Sigurðsson</creator>
+    <creator type="arranger">Sigurður Flosason</creator>
+    <rights>Texti: Aðalsteinn Ásberg Sigurðsson 2009 – Vb. 2013</rights>
+    <rights>Lag: Sigurður Flosason 2009 – Vb. 2013</rights>
+    <rights>Sálmabók nr. 728</rights><encoding><software>Hand transcription from the vector PDF of Sálmabók nr. 728</software></encoding></identification>
 <part-list>
 <score-part id="P1"><part-name>Lag</part-name></score-part>
 </part-list>

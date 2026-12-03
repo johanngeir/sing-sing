@@ -4,10 +4,9 @@
     <work-title>Nóttin var sú ágæt ein</work-title>
   </work>
   <identification>
-    <creator type="composer">T Einar Sigurðsson í Heydölum – Vísnabókin 1612 – Sb. 1945
-L Sigvaldi Kaldalóns, 1941 – Vb. 1946
-R Sigvaldi Kaldalóns</creator>
-    <rights>Copyright © </rights>
+    <creator type="composer">Sigvaldi Kaldalóns</creator>
+    <creator type="lyricist">Einar Sigurðsson í Heydölum</creator>
+    <rights>Texti: Einar Sigurðsson í Heydölum – Vísnabókin 1612 – Sb. 1945</rights>
     <encoding>
       <encoding-date>2026-11-09</encoding-date>
       <encoder>Gudny Einarsdottir</encoder>
@@ -566,6 +565,7 @@ R Sigvaldi Kaldalóns</credit-words>
       </note>
     </measure>
     <measure number="4" width="242">
+      <print new-system="yes"/>
       <attributes />
       <harmony color="#000000" default-y="17">
         <root>
@@ -1624,6 +1624,7 @@ R Sigvaldi Kaldalóns</credit-words>
       </note>
     </measure>
     <measure number="9" width="266">
+      <print new-system="yes"/>
       <attributes />
       <harmony color="#000000" default-y="21">
         <root>
@@ -3430,6 +3431,7 @@ R Sigvaldi Kaldalóns</credit-words>
       </note>
     </measure>
     <measure number="4" width="242">
+      <print new-system="yes"/>
       <attributes />
       <harmony color="#000000" default-y="17">
         <root>
@@ -4429,6 +4431,7 @@ R Sigvaldi Kaldalóns</credit-words>
       </note>
     </measure>
     <measure number="9" width="266">
+      <print new-system="yes"/>
       <attributes />
       <harmony color="#000000" default-y="21">
         <root>
@@ -6240,6 +6243,7 @@ R Sigvaldi Kaldalóns</credit-words>
       </note>
     </measure>
     <measure number="4" width="242">
+      <print new-system="yes"/>
       <attributes />
       <harmony color="#000000" default-y="17">
         <root>
@@ -7251,6 +7255,7 @@ R Sigvaldi Kaldalóns</credit-words>
       </note>
     </measure>
     <measure number="9" width="266">
+      <print new-system="yes"/>
       <attributes />
       <harmony color="#000000" default-y="21">
         <root>
@@ -8783,6 +8788,7 @@ R Sigvaldi Kaldalóns</credit-words>
       </note>
     </measure>
     <measure number="4" width="242">
+      <print new-system="yes"/>
       <attributes />
       <harmony color="#000000" default-y="17">
         <root>
@@ -9792,6 +9798,7 @@ R Sigvaldi Kaldalóns</credit-words>
       </note>
     </measure>
     <measure number="9" width="266">
+      <print new-system="yes"/>
       <attributes />
       <harmony color="#000000" default-y="21">
         <root>

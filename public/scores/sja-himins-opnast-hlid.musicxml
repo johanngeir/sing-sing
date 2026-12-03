@@ -4,10 +4,11 @@
     <work-title>Sjá, himins opnast hlið</work-title>
   </work>
   <identification>
-    <creator type="composer">T Björn Halldórsson – Sb. 1886 
-L Jólalag frá 14. öld – Klug 1529, 1533 – Sb. 1589
-R Sálmasöngsbók til kirkju- og heimasöngs 1936</creator>
-    <rights>Copyright © </rights>
+    <creator type="composer">Jólalag frá 14. öld</creator>
+    <creator type="lyricist">Björn Halldórsson</creator>
+    <rights>Texti: Björn Halldórsson – Sb. 1886</rights>
+    <rights>Lag: Jólalag frá 14. öld – Klug 1529, 1533 – Sb. 1589</rights>
+    <rights>Sálmabók nr. 36</rights>
     <encoding>
       <encoding-date>2026-11-09</encoding-date>
       <encoder>Gudny Einarsdottir</encoder>
@@ -630,6 +631,7 @@ R Sálmasöngsbók til kirkju- og heimasöngs 1936</credit-words>
       </note>
     </measure>
     <measure number="5" width="251">
+      <print new-system="yes"/>
       <attributes />
       <harmony color="#000000" default-y="27">
         <root>
@@ -2910,6 +2912,7 @@ R Sálmasöngsbók til kirkju- og heimasöngs 1936</credit-words>
       </note>
     </measure>
     <measure number="5" width="251">
+      <print new-system="yes"/>
       <attributes />
       <harmony color="#000000" default-y="27">
         <root>
@@ -5151,6 +5154,7 @@ R Sálmasöngsbók til kirkju- og heimasöngs 1936</credit-words>
       </note>
     </measure>
     <measure number="5" width="251">
+      <print new-system="yes"/>
       <attributes />
       <harmony color="#000000" default-y="27">
         <root>
@@ -7432,6 +7436,7 @@ R Sálmasöngsbók til kirkju- og heimasöngs 1936</credit-words>
       </note>
     </measure>
     <measure number="5" width="251">
+      <print new-system="yes"/>
       <attributes />
       <harmony color="#000000" default-y="27">
         <root>

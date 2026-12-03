@@ -4,8 +4,9 @@
     <work-title>Seljadalsrósin</work-title>
   </work>
   <identification>
-    <creator type="composer">Charles W. Glora; arrangement: Carl Billich</creator>
+    <creator type="composer">Charles W. Glora</creator>
     <creator type="lyricist">Fr. A. Friðriksson</creator>
+    <creator type="arranger">Carl Billich</creator>
   </identification>
   <part-list>
     <score-part id="P1">

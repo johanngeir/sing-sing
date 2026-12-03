@@ -3,9 +3,12 @@
 <score-partwise version="3.1">
   <work><work-title>Eitt ljós, eitt ljós við kveikjum</work-title></work>
   <identification>
-    <creator type="lyricist">T Eyvind Skeie 1987 – Iðunn Steinsdóttir 2012</creator>
-    <creator type="composer">L Sigvald Tveit 1988, 2012</creator>
-    <creator type="arranger">H Sigvald Tveit</creator>
+    <creator type="composer">Sigvald Tveit</creator>
+    <creator type="lyricist">Iðunn Steinsdóttir</creator>
+    <creator type="arranger">Sigvald Tveit</creator>
+    <rights>Texti: Eyvind Skeie 1987 – Iðunn Steinsdóttir 2012</rights>
+    <rights>Lag: Sigvald Tveit 1988, 2012</rights>
+    <rights>Sálmabók nr. 555</rights>
     <encoding><software>hand transcription from the Sálmabók PDF</software></encoding>
   </identification>
   <part-list>

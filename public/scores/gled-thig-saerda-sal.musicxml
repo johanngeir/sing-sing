@@ -4,9 +4,12 @@
     <work-title>Gleð þig, særða sál</work-title>
   </work>
   <identification>
-    <creator type="composer">Sigvaldi Kaldalóns, 1944 – Vb. 1946</creator>
-    <creator type="lyricist">Stefán frá Hvítadal 1912 – Sb. 1945</creator>
+    <creator type="composer">Sigvaldi Kaldalóns</creator>
+    <creator type="lyricist">Stefán frá Hvítadal</creator>
     <creator type="arranger">Sigvaldi Kaldalóns</creator>
+    <rights>Texti: Stefán frá Hvítadal 1912 – Sb. 1945</rights>
+    <rights>Lag: Sigvaldi Kaldalóns 1944 – Vb. 1946</rights>
+    <rights>Sálmabók nr. 49</rights>
   </identification>
   <part-list>
     <score-part id="P1">
