@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 3.1 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="3.1">
+<work><work-title>Ó, þú Guðs lamb, Kristur</work-title></work>
+<identification>
+<creator type="composer">Martin Luther</creator>
+<rights>Texti: Jóh. 1.29</rights>
+<rights>Lag: Martin Luther 1528 – RAO 1964, 1967 – Sb. 1972</rights>
+<rights>Sálmabók nr. 310</rights>
+<encoding><software>hand transcription from Sálmabók nr. 310 (kirkjan.is/salmabok); unmetered: hidden phrase-length meters</software></encoding>
+</identification>
+<part-list><score-part id="P1"><part-name>Lag</part-name></score-part></part-list>
+<part id="P1">
+<measure number="1">
+<print><measure-numbering>measure</measure-numbering></print><attributes><divisions>4</divisions><key><fifths>-3</fifths><mode>major</mode></key><time print-object="no"><beats>8</beats><beat-type>4</beat-type></time><clef><sign>G</sign><line>2</line></clef></attributes><direction placement="above"><direction-type><metronome><beat-unit>quarter</beat-unit><per-minute>80</per-minute></metronome></direction-type><sound tempo="80" /></direction><barline location="left"><bar-style>heavy-light</bar-style><repeat direction="forward" /></barline>
+<harmony><root><root-step>E</root-step><root-alter>-1</root-alter></root><kind text="5">power</kind></harmony>
+<note><pitch><step>E</step><alter>-1</alter><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><lyric number="1"><syllabic>single</syllabic><text>Ó,</text></lyric></note>
+<note><pitch><step>F</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><lyric number="1"><syllabic>single</syllabic><text>þú</text></lyric></note>
+<note><pitch><step>G</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><lyric number="1"><syllabic>single</syllabic><text>Guðs</text></lyric></note>
+<note><pitch><step>G</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><lyric number="1"><syllabic>single</syllabic><text>lamb,</text></lyric></note>
+<harmony><root><root-step>A</root-step><root-alter>-1</root-alter></root><kind text="">major</kind><bass><bass-step>E</bass-step><bass-alter>-1</bass-alter></bass></harmony>
+<note><pitch><step>A</step><alter>-1</alter><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>half</type><lyric number="1"><syllabic>begin</syllabic><text>Krist</text></lyric></note>
+<harmony><root><root-step>E</root-step><root-alter>-1</root-alter></root><kind text="">major</kind></harmony>
+<note><pitch><step>G</step><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>half</type><lyric number="1"><syllabic>end</syllabic><text>ur,</text></lyric></note>
+<barline location="right"><bar-style>tick</bar-style></barline>
+</measure>
+<measure number="2">
+<attributes><time print-object="no"><beats>4</beats><beat-type>4</beat-type></time></attributes>
+<note><pitch><step>G</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><lyric number="1"><syllabic>single</syllabic><text>þú</text></lyric></note>
+<note><pitch><step>F</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><lyric number="1"><syllabic>single</syllabic><text>sem</text></lyric></note>
+<note><pitch><step>G</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><lyric number="1"><syllabic>single</syllabic><text>burt</text></lyric></note>
+<note><pitch><step>A</step><alter>-1</alter><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><lyric number="1"><syllabic>single</syllabic><text>ber</text></lyric></note>
+<barline location="right"><bar-style>none</bar-style></barline>
+</measure>
+<measure number="3">
+<print new-system="yes"/>
+<attributes><time print-object="no"><beats>5</beats><beat-type>4</beat-type></time></attributes>
+<harmony><root><root-step>B</root-step><root-alter>-1</root-alter></root><kind text="">major</kind><bass><bass-step>E</bass-step><bass-alter>-1</bass-alter></bass></harmony>
+<note><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>half</type><lyric number="1"><syllabic>begin</syllabic><text>heims</text></lyric></note>
+<harmony><root><root-step>A</root-step><root-alter>-1</root-alter></root><kind text="">major</kind><bass><bass-step>E</bass-step><bass-alter>-1</bass-alter></bass></harmony>
+<note><pitch><step>A</step><alter>-1</alter><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><lyric number="1"><syllabic>end</syllabic><text>ins</text></lyric></note>
+<harmony><root><root-step>E</root-step><root-alter>-1</root-alter></root><kind text="">major</kind></harmony>
+<note><pitch><step>G</step><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>half</type><lyric number="1"><syllabic>single</syllabic><text>synd,</text></lyric></note>
+<barline location="right"><bar-style>short</bar-style></barline>
+</measure>
+<measure number="4">
+<attributes><time print-object="no"><beats>8</beats><beat-type>4</beat-type></time></attributes>
+<note><rest /><duration>4</duration><voice>1</voice><type>quarter</type></note>
+<harmony><root><root-step>C</root-step></root><kind text="m">minor</kind></harmony>
+<note><pitch><step>G</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><lyric number="1"><syllabic>begin</syllabic><text>mis</text></lyric></note>
+<note><pitch><step>F</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><lyric number="1"><syllabic>middle</syllabic><text>kunn</text></lyric></note>
+<note><pitch><step>E</step><alter>-1</alter><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><lyric number="1"><syllabic>end</syllabic><text>a</text></lyric></note>
+<harmony><root><root-step>E</root-step><root-alter>-1</root-alter></root><kind text="">major</kind><bass><bass-step>G</bass-step></bass></harmony>
+<harmony><root><root-step>E</root-step><root-alter>-1</root-alter></root><kind text="">major</kind><bass><bass-step>A</bass-step><bass-alter>-1</bass-alter></bass><offset>4</offset></harmony>
+<note><pitch><step>G</step><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>half</type><lyric number="1"><syllabic>single</syllabic><text>þú</text></lyric></note>
+<harmony><root><root-step>B</root-step><root-alter>-1</root-alter></root><kind text="">major</kind></harmony>
+<note><pitch><step>F</step><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>half</type><lyric number="1"><syllabic>single</syllabic><text>oss!</text></lyric></note>
+<barline location="right"><bar-style>light-heavy</bar-style><repeat direction="backward" times="2" /></barline>
+</measure>
+<measure number="5">
+<print new-system="yes"/>
+<harmony><root><root-step>E</root-step><root-alter>-1</root-alter></root><kind text="5">power</kind></harmony>
+<note><pitch><step>E</step><alter>-1</alter><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><lyric number="1"><syllabic>single</syllabic><text>Ó,</text></lyric></note>
+<note><pitch><step>F</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><lyric number="1"><syllabic>single</syllabic><text>þú</text></lyric></note>
+<note><pitch><step>G</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><lyric number="1"><syllabic>single</syllabic><text>Guðs</text></lyric></note>
+<note><pitch><step>G</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><lyric number="1"><syllabic>single</syllabic><text>lamb,</text></lyric></note>
+<harmony><root><root-step>A</root-step><root-alter>-1</root-alter></root><kind text="">major</kind><bass><bass-step>E</bass-step><bass-alter>-1</bass-alter></bass></harmony>
+<note><pitch><step>A</step><alter>-1</alter><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>half</type><lyric number="1"><syllabic>begin</syllabic><text>Krist</text></lyric></note>
+<harmony><root><root-step>E</root-step><root-alter>-1</root-alter></root><kind text="">major</kind></harmony>
+<note><pitch><step>G</step><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>half</type><lyric number="1"><syllabic>end</syllabic><text>ur,</text></lyric></note>
+<barline location="right"><bar-style>tick</bar-style></barline>
+</measure>
+<measure number="6">
+<attributes><time print-object="no"><beats>4</beats><beat-type>4</beat-type></time></attributes>
+<note><pitch><step>G</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><lyric number="1"><syllabic>single</syllabic><text>þú</text></lyric></note>
+<note><pitch><step>F</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><lyric number="1"><syllabic>single</syllabic><text>sem</text></lyric></note>
+<note><pitch><step>G</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><lyric number="1"><syllabic>single</syllabic><text>burt</text></lyric></note>
+<note><pitch><step>A</step><alter>-1</alter><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><lyric number="1"><syllabic>single</syllabic><text>ber</text></lyric></note>
+<barline location="right"><bar-style>none</bar-style></barline>
+</measure>
+<measure number="7">
+<print new-system="yes"/>
+<attributes><time print-object="no"><beats>5</beats><beat-type>4</beat-type></time></attributes>
+<harmony><root><root-step>B</root-step><root-alter>-1</root-alter></root><kind text="">major</kind><bass><bass-step>E</bass-step><bass-alter>-1</bass-alter></bass></harmony>
+<note><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>half</type><lyric number="1"><syllabic>begin</syllabic><text>heims</text></lyric></note>
+<harmony><root><root-step>A</root-step><root-alter>-1</root-alter></root><kind text="">major</kind><bass><bass-step>E</bass-step><bass-alter>-1</bass-alter></bass></harmony>
+<note><pitch><step>A</step><alter>-1</alter><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><lyric number="1"><syllabic>end</syllabic><text>ins</text></lyric></note>
+<harmony><root><root-step>E</root-step><root-alter>-1</root-alter></root><kind text="">major</kind></harmony>
+<note><pitch><step>G</step><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>half</type><lyric number="1"><syllabic>single</syllabic><text>synd,</text></lyric></note>
+<barline location="right"><bar-style>short</bar-style></barline>
+</measure>
+<measure number="8">
+<attributes><time print-object="no"><beats>8</beats><beat-type>4</beat-type></time></attributes>
+<note><rest /><duration>4</duration><voice>1</voice><type>quarter</type></note>
+<harmony><root><root-step>C</root-step></root><kind text="m">minor</kind></harmony>
+<note><pitch><step>G</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><lyric number="1"><syllabic>single</syllabic><text>gef</text></lyric></note>
+<note><pitch><step>F</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><lyric number="1"><syllabic>single</syllabic><text>oss</text></lyric></note>
+<note><pitch><step>E</step><alter>-1</alter><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><lyric number="1"><syllabic>single</syllabic><text>þinn</text></lyric></note>
+<harmony><root><root-step>E</root-step><root-alter>-1</root-alter></root><kind text="">major</kind><bass><bass-step>G</bass-step></bass></harmony>
+<harmony><root><root-step>E</root-step><root-alter>-1</root-alter></root><kind text="">major</kind><bass><bass-step>A</bass-step><bass-alter>-1</bass-alter></bass><offset>4</offset></harmony>
+<note><pitch><step>G</step><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>half</type><notations><slur type="start" number="1" /></notations><lyric number="1"><syllabic>single</syllabic><text>frið!</text><extend /></lyric></note>
+<harmony><root><root-step>B</root-step><root-alter>-1</root-alter></root><kind text="">major</kind></harmony>
+<note><pitch><step>F</step><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>half</type><notations><slur type="stop" number="1" /></notations></note>
+</measure>
+<measure number="9">
+<print new-system="yes"/>
+<attributes><time print-object="no"><beats>13</beats><beat-type>4</beat-type></time></attributes>
+<note><rest /><duration>4</duration><voice>1</voice><type>quarter</type></note>
+<harmony><root><root-step>C</root-step></root><kind text="m">minor</kind></harmony>
+<note><pitch><step>E</step><alter>-1</alter><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><notations><slur type="start" number="1" /></notations><lyric number="1"><syllabic>begin</syllabic><text>A</text></lyric></note>
+<harmony><root><root-step>F</root-step></root><kind text="m">minor</kind></harmony>
+<note><pitch><step>F</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type></note>
+<harmony><root><root-step>E</root-step><root-alter>-1</root-alter></root><kind text="">major</kind></harmony>
+<note><pitch><step>G</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type></note>
+<harmony><root><root-step>D</root-step><root-alter>-1</root-alter></root><kind text="">major</kind></harmony>
+<note><pitch><step>A</step><alter>-1</alter><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>half</type></note>
+<harmony><root><root-step>E</root-step><root-alter>-1</root-alter></root><kind text="">major</kind></harmony>
+<note><pitch><step>G</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type></note>
+<harmony><root><root-step>B</root-step><root-alter>-1</root-alter></root><kind text="">major</kind></harmony>
+<note><pitch><step>F</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type></note>
+<harmony><root><root-step>C</root-step></root><kind text="m">minor</kind></harmony>
+<note><pitch><step>E</step><alter>-1</alter><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><notations><slur type="stop" number="1" /></notations></note>
+<harmony><root><root-step>F</root-step></root><kind text="sus2">suspended-second</kind></harmony>
+<harmony><root><root-step>F</root-step></root><kind text="">major</kind><offset>8</offset></harmony>
+<note><pitch><step>F</step><octave>4</octave></pitch><duration>16</duration><voice>1</voice><type>whole</type><lyric number="1"><syllabic>end</syllabic><text>men.</text></lyric></note>
+<barline location="right"><bar-style>light-heavy</bar-style></barline>
+</measure>
+</part>
+</score-partwise>
